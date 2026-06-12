@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Data OS">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAdpklEQVR42u2deXRU153n7/bWqlIJJEACTDA7eAEMtuPgBYP3BeKAIXYwttPnTKenM6czMzlZHHc8PY47TtonnU66PSedODFmi8PmtBfwihfANjg4ZgcbxI7WklT19neX+eMJIWNQlV6VQEL3e+pwQKjecu/n/e7v93v3/i5MpYYAKakzCckmkJJwSEk4pCQcUhIOKQmHlIRDSsIhJeGQknBISTikpCQcUhIOKQmHVDeKACBkK0hJyyEl4ZCScEhJOKQkHFISDikJh5SEQ0rCISXhkJKScEhJOKQkHFISDqlzLiKEfGUvJS2HlIRDSsIhJeGQknBISTikJBxSEg4pCYeUhENKSsIhJeGQknBIdZtIfKwQwhh12zvd6G2xEKLD30otjDGEsMjLpIx1UxNACDHGxR0BMMY557HhELHOimzbZszpBtsDT/6JIET4lBDGWAjBOT/JiSjuLKK1tRkAevKMcdAAgKRSZUKI6IClJYNSmstlijsMx9g0TVOIOHzAZLIqhs3wPOe6a6+ZMfM613YQKiEfIgyp7wdBEFq23diYaWxqrq9vbM602I4bBC4AWNc1RSEIYc55bHMihEAILbj/a9XVA8OQxrAfQghVVY4ePb546eqStkA7GeGAAZULF8xFCAEgYhDMOTcS5jtvb3z7nY26bsawH3GGFYRQELg3Tv/KI4/8UIStkCglHU844JxzwRjz/SAMQ98PTpyo2/dZzf79B/+ydfvWj7efOFHv+zlN0zVNi1qhq00fwfHtv394wmWTAHNBnN4VAOLQdT7+ZNfWrdtN04htvc/Ywq7r3jd/9uNPPA5YDqA4g4ugIVTSBD352utvmGbyHMERtbBtO2HQ0lTfRAj+fMsX+OSdcVyIvg4hBBBChBDGOJk0x48fffnlEzAhruM2NmU++WTn2lfXv/baO/sPHIIIJRNmDEQAAE1NGaul3nHcjo9+4VaEUlZR2X/hgrlbtmyF0CjhsBqGYWVl5X3zv2q11LquhxCM0aSUsoqBwLKc2ONmfIeUEKKouq5rhJB294dzUWAnQQi/6M8KIYQQ7T5U9E/OQRgyx3GFABijfuXp22+98Y7bZpyorX/1tXd+9/tlH27+GGMcPbtdGmg0TTMMnXMRwRF5DZyzAo+BMfZcb/asW//t188cPnxUVbV4Q/vphyU415KbN/fuSy8Z15rLqapSuL1BCLZfPKVUUXVFKaKLYw+Knufnsq2trdl2OIQQmqZqmpa3hyCEQRB6ntfxMY3CH1VVTVPXdD0MAtf1KKXRPQOA2++5NRsCANLpsocfnD/na3e89PLrP3/q/23bvjOZTCGECjchuZzV3JJ1P285TNMo0IeAEAZBMGRw1fx5s37yxC90XS9J4EIpMxOJhQ/M5YLDLvaI7/vtTUopxap6WiN3u0N6Rg4IIa2tjd/77nd+9Oh3Mg1N7cSc4eYZ69+v/LfPLP3u9x4vK0syxqOnVtVUQ9crB1RcNKR6/PjRV105aeqUif37pW3HDYLgi0FdFLlgjMvKUnV1Df/6y//89dPPcs50XWeF9ZJpGhghcbJxGWO6rv3Xmj+MHTPSdf1CjDnnXNe1mprDM26Zn83mCMFFRtwY41wud9utM1Y9/59eh57OxxPtP6DyyZ/+8qc/+2U6XUEpbSfG9wO/4OOU0nI4jtd+UkJILtdaIKeR5cjlWoXgERxRKoNz8elnNRsYBYAbRnLsmJHz581auGDOoEEDstkchKjjsdvTAJlMSyJh/uzJR6dNu/Lb//Do8WN1yVSiED5yOUsIEB0TQkgZM3wtup6ueI7e2HGjZt11y2+fWVxeXk5pUdYj8pQfXHivoimO6xae52iz5blWAJR2OIQACMHYwVT8GAwhpCikoyAkhV8HhBDCU99VCFEURdPURMJMp9PpdD+C0Y5de374o5/MvGX+mj+vS6VSkRNyJu8HM8aaMs1333nz2heXXD5xQms2W0izEkI63oLSdhdnSMZ1fiOMsgcWzEmlkkWSgRCyHWfKFZffctP1Vs6ObqFwLwoh1LFJo7srJsxGRWJ+mor8ejRSMMYYYwIA0zDKy8v31xz6+v3fevLn/55ImJ30EME409wyZsyIlX/8zRWTLsvlrLx8nPECvnjY/D1qu1ddOWnG9Ots2y4mpwkh5Iw+8I056XRZxFn0AJ2zHiklHN0tzjmlzNB10zT/8bGf/uypp1OpZCdmnxCSy1lDh1YvX/L0iBFfOi1G7Sr5CCHbdvbuO0AI7ryVheCEkAcfuJcQIuJmOyBEnueNGjVy9qzbbNvBGGGELMveu/czRVE4Pw9rz3rBizfOOYQglUr/38d/8cKf16XTqU74wBjnctaokcOf/vU/67rGGCvm7QnGePGyVZlMq9Lp44sxtix7xoxrp06dZMclEiHo+978ebOGDKkKgoBzbiYTr7/53uaP/mqYRkmC5AsQDgAA5wJCCAB89LF/OXGiXlWVTh5lQkhzS8vNN1//yA/+h23bsY0H5zyRMD/+eMdrr79tJvN4uJSysrLkwgVzOY+DI4QgCIJBg6rumzfb8zyIEEIoDIJnn1vBmSj27eCFDUd7V+3Zs+cPz/4xkcjzpgBjnG3N/t3fLrzmy1dalhWbDwihEHzR4pW+H3R+EIyxbTuz7rp5zJhRrut19YwYY9d1Zs+6Zey4Ua7rCSESCfODD7Zu2LApmTQF5xKO/HxomrF46erjx2tVVe3EeEAIKWXJZOKRH3ybkPiLxTlniURi46YPPvjgo86JjB796upB982fFQRdzjtRylKp1MIFcxllUbYbIbRoyQpKHUwwOE+L3ZEonbo26UKcLVw428EBY0zTtAM1Na+/8a6ZMFk+45HLWTNnXHvD9dfYtoUQEoWdr+MLnyhhz7mzaPFKmM8YIAQ9z5t/76yqqio/CDoJiE4Txsi2rZkzrps65XLbdiCEpmHs2Ln3pZffgMhkBYfHootNmlfdYTm6ZYBs544xtu7V9WEQIojyWhpV1R5aOA8hGM0aKgzZz4kxBoD58itv7NyxxzCMTo0Hcl1/zJiRs+++xXNtjFGBzwpj7cEOjsJ5TVOXLV/T0NBACDmPFTJ62TRBzrmq6h9u+WtDQ5Oq5BkvEEKO48ycce3o0aM8z0Ox3DohACakoaFx2fI1mqZ2fkYIAaV04YK5qVRZGBb0xCOEXNe56sorZtw4zbIchKCqqocPH12x8iVdNwQ/n9VTehkcQgBFIbW1Ddt37C6gq2AY0orKfjOmTwtDD+GYNyu4MAzjT6tePnz4aOe+TpQQmzpl4swZ1ztOQQkxCAHn/MEH7k2mkpSyyO9etWZtzcGDuqZxwSUcXegpjLHn2bt27SOqWsALWAEEmHHjNFU1GOPxBjwuuKZpBw8eXLVmbd5ASQiOCXpo4VxFUfJeXvRqZtzYsXffdbNj2RgjQkgm07x46SpCFHG+90nqfbPPIQQAiH2fHmA0//Q+hJDn+RMnTujXr5xSCmInDIQghCxZuqo500LyJ8ScG2+cdtWVk103T0IMQhiG/jfum101aEAQhpzzZDKx9tX127fvNAyDcwlH1xNiAJAjR467hb20pJRWVvQfM3pEEISxs0lccMMwt23fue61t5P5EmKMsWQy+eADeRJi0XSQwYOHzLt3luN6CKEI5UXPrRDivCW+ejccQghCyPETdZ7nQ4jyuh2csWQyccmEMZwHBc63O6OvE808XbR4hef5ndsDhLBj2Xffdcu4sWM6MR7RPO05X7195MjhnudzLpJJc8PGzRs2fmiaJudcwhFHhOCGhkbfL6izuRBYVYYMqSpy6QBjzDDMd9/7YNP7WxKJBOs8IRaGVYMG3Pf1r4ZhcDYbQClNl5Uv+MacMKQQto14zy7+k+d5COGeUOWxt6548wNqWTbGBVgCCAVl1VUDEVKLHMUxxp7nLFq8AsI8yRyEkON68+69u7q6OgjOwAfG2HHsW2+dPnnypY7jAAAM0/hk2+61a9cbRoJ120KpCx8OhBCltDWbgzD/E4YgZIwOHDig+AnAjDHDSLzyylvb8yfEoOf5o0ZdfM/s2zzvDEt7OOeapj30wDwIYZThU1Vl6bLVLS2ZYqYESzhE1Lie5xfoQ3AuTNPABHMuinTzFEXJNDctW75GLSwhtmDBnFQq3T5v76TZQI7jfOWaK6+//suW5UCIdF2tOXB45aqXNa1HeBu9e1jhnJ/W4p27k7qu4ZOTRYs8r6YZK1a9dOjgkc6zcAghx3amTL78lptucF2nY2AVfemhhfMMQ+eccc5Nw1i5+uUjR4/kzexJOAoKHApfxigE1zUVYVx8s0fT7g8dOrx6zSt5YwohBEbwwYX3KsqpfF20mu3SS8ffcfsMy7IRQgpR6hubli5bQ4gqBO85Td1bLQeEELctIi3glwEMKRNClCR3IAQgRFmybHUm05w/IWY706df8+Wrp7TPWYQQUBouuP+eyor+lFLGeSKZeOWVN3fu2t0TEl+nwSFK/SncdYjzgRBE3UwUUqAlgAh6nscYLey8nV8n4JwZhrFtx861r64vJCGWSCQWLpgLAINtC0n8Lw27aO7X7owmFBKMHcd5dvGKTlume5v0bJ9eajkEglBRlELhgNDz/GguatEjuoiiY1BwQsy27LvuvGn8uLGu5xCCfd+dO+eu4cOH+b7PBU8kzHfeff/997eYpsk5A6BnWY5eiIYQRCGpVEJwlnf6iBAAI9Tc3FJM+vwL9oCbprlhw4cbNm1OJhOdTHiGEIRhOGhg5f333ROGIQ1p//4V37j/Ht8PIEQQQCH4oudWBKFf8joOfRcOTEi6LMV4fjdCCI4IOX6ijlIf45LdL0LY89znnluRNwCKEmL3zrlr2EUX2U7znXfcdNml413XBUCYprl1645XX19v9pjEV6+Hg3OeLkvpul74dIfa2gYAWAlnqbUlxNa9uX37rkISYiNHXTx71q1CiG8+9PVoVpoQQFHJkmUrs9k8Sx8kHF2IUyhlQwYP0nVVsPwjNMbYse3P9h8EQCltoKgopLk5s2RZQTPEOGX3fPX2u++adeXUiY7jIAR1Xfvs05rVa9bpep75sBKOLsDBOR1cXaVrOuO8czdCCEEwzmatHTt3K4pW2kAxSoitXP3ywYOHOy88gRByXPeyS8f94qkfRyXwOOemof9p5YvHTxzrfHaZhKNLcAAA2MiRwzVDF4Ll9U5UVTlQc6i2tkFRcGm7IEqIHT58eOXqVxL5yj4JIVRVra4aSCkFAKqKUlvXsGz5C4qi9dht9nrjZB9OiD52zEjBCglVhKpp723YbFlRkZkSd0OUEFu6bFVjvoRYdDFRVpdzZiYTL7702p69ew1D5z1yTOl9cEQOR7qsbOLESzzfhzDvWhLkOM7rb74LIe4mUg3D2L5z99p1b+VNiIGTBccwxlbOWrR4JUKoJ2/O2cvgQAj6fjB+/OgvDRsSBGHnb2U557qu79r16Ucf/dUwjG6KFaNX7oueW+EVtgqSMZZMmuvf3rh5y1bDMHus2eiVloPzcMb0aYVUSuFCqJqyZPmq1tYW0m2xImPcNBMbN3743sY8CbGTt4AY5c8uWhGGYQ9MfPViOMKQlpWl77zzpiAI8poNQ9cPHDi0ctVL8Uq0dsWeIc/3Fi3+E8j3bi9alrLlo7++8dY7ptkTE1+9FQ5CsOPYN8+8ftLll+QtzMK50HXt3//jD8eOHe/uWDFKiK1dt/6TbbuNTsMWIQQm+LklKy0rpyi4hzd4r4EjqvFuGMbffeuhvBPAGGNlZalNm7Y884dlppk4B+O6opCWlszS5as7AZELbhj63r37//ziq7pudqky3fmBo7Sr7LueKci/uL7tgcPEspoffujr02+4JpvrrCSLEEJRlFwu970f/iRa29Kx5G2hp+wYrRbwDc65qhorVr9UU3NY09SoXO5pYozruv7H51+oqzsR1Z/p6qr/kjTp+V1lX+JEU9TZra3NV1919WM/+l+u63ZiOSJGE8nE9x954v0PPmwf17t1WIkynpqmHj1yeNXqFxNlqajUokJOfTDGyYRZW1u//Pk1RNE560qx5S68ESrlbZKebtkQQgi2tjZddullz/7+39LpMufsy4QiksrTZY8/8a+/e2ZpMpk+lx6fEIIQbfGS1XPn3K3rGmefS+1TxsrL08uff2H//gPJZKrnjyk9FI6oNH5EgOt6lLq33XrLf/zqn4cMqe6klmNbNeNU8oknf/XYP/1LIpE4x2npqBzIZ/trrv7KndHWMF+Mw23bMQyzV5ABSrhTU1QVtfDAHSF0srQt7zgmcM4554zSIPABAKNHj/z7bz30N9+8H2N0NjKEENFsPErDf/jfj/3q179LJBKFDCUE4/a5GPBk1dzT3uRhjKPr7OjVMsbOcnARVRSKCiOLzxMf1Qnq5E0hxqhjzjRqosLLirQ36WlefDE7NcVMRtm2I0TH7RoIAJ5t2wXN/YfQcV1Ks83NHgC8Q+iEMFY1TauqGnjF5MvuuG3GHbfPHDK4qjWbC8PwbOXPCcHl6X67du/7n9/9P6+9/mYymS6wPms213GnJggAsyyNUtrxDpqbWyhtbWlxO1wnUNWUopy5omG0lLdTl+isTZrLWQB4HZoUARC4XmGVyyG0bYdSL5NpAICeckGgkTDNeEY05mY8vm/fOH1ax52aEEK+71x/3bWek2fvJgSh53pXTZ30g+99v2Pgp6qqYegDKiuGDRsyauTwysr+uq5ZlpNpbsEYn3ZMzjnnQlFIOl2WzeZ+8cvf/Oypp+vrG1Kp8kL8jKjE+N/+t28Orh4UhtH0QSgEJ5hUVvYPw7bV8UKIbz583w03XBNdZ3uh9OXPv3Do0FkLucToiWjF/exZt105dVL7BisQwiAMJ06c4OXjAyHkOc6N06ch9N32ZVGccyOReHv9hnfefU/T4sTz0DQHdD0ZRbLZ+sf/6bFHf/yPIMyCaPmeAADCwHEdx8lLuhDC0HUtmQBCnHpOhABccMYopUEQUko55widssMn618LjJGua7quNzVl/uvF137z28Ufbv6LquqaphZCBoSQc04IeX/DS5dcPhkwB2AETm7TZrVmKWXtd1BWloKK0nadvC0xdNPMOW++9V4ymSxVBgUhZFm5Z3//qwcf/htAcyDa30gAAKFnWV4BxkMIYZqGapqnmjSkQCn7+U+f/P4jj5aVDSx8DVjxPge02nZqauxoRRFCCBe0Qtx23JxlnckTbRv+o26MEgYQoqjqjaapiqI6jr1796evrHtr9QuvbN26DUKUSpVFRdO7dA9NTRmrpe60ZCsmBIJTxeUymeYO6ZY2yxGGISh9/QyYzeZCN5PJNHccQKMtLPM3KYSWZfNs7lR8RGnFQJGz7POwU5PStlOTXsT8R+XMgQqEEEKEYLQpJMSEhaFtO62t2R079364eeum9z/6cPPHLS1NCCnJZBK01fzrstp3asJnHwc73h0XIMqwdNMLM0VRFEPXdZ3Eq67/+W+FPWqnppKkCig9bXfITF1dY03N4c/213y2/2B9faPnWQAQXTdSqfLIIY19ulzOam7O5i3O1DFZGtkLSmnp7QaEruvmmltbW7NFbifbbjmK3akphs8BurJjV7xsY7RfQhCEQRAIEbQ/V4pCCMYCiCg9XeS5TNOIt2+y63qUMVjqG9d1vfOy7jGAK2anpphwtMcLp0XzJUh/td0UODm4IAQhgKD9ZUUJ+4Mx9sWEROeXF/0mRqg7anaVtklh0Ts1FZkE696iZm1WpPsygHEHxG7KvWJc+iYt5lLJ+TpxT1BPu/6z7LV73kR61NVI9Sgh2QRSEg4pCYeUhENKwiEl4ZCScEhJOKQkHFISDikJh5SUhENKwiEl4ZDqRpHePidDqhvhOHenKnqKE+wBGAsAQU+4igsNDlrsfD8KUZGt0mFdbtxhuGhDW+xGYkBAgPKWUexVcEAAUmaRx0hzD7YtTIv3tEFBjaKeOghcpJyaZxyjEQQgoqgnH0IYMp9xH3S/Det+OCAElIGk6T73KEiZgLKurhWDQAiIU8x5/9NHy5kXQtT16dkQQA4Cw1v3HRCaAHa5Qr4AgAhhYfW/XzHLwioBcQyIAEDh4KYaoPCY9oNzmtSTr2576tVtjyeMgZzTC8hyxIIDAAEgBgykTdCPiRDGemSgAAQ4igGEEQ8ORQhMVKKnCVHjufECAsKAoQKFxYfDVE2C9XPjdpxLn4O1feLAAQBjlIGQgbhwAMAAFRwIBgCPAQcQggomOBUcibhwCA64AFzE7FsuKBPinG0SeC6jFXjqE+u7pw4QD462L8ZdG9h2AAjOZ8AS8+57PBysBJaDMkBLYzm6HjsKUBrLwQEvwudgnF5wlgNC0L8MlCViwCHafA4ysA4oTAAYy92HAgSgTEsCkIjnc0AhTKKqyf4KASTWuCAgUBhIGkCN63MwDtIGUEni3GQ6uh+OaDVqEJKn1wBVAZzHiVYA4iL8cSMwhMriVcaAGDAQ7lsLmBLD5wAAICAChPdbewOE42U7BASYg7XNIHa6RgiuKtq+2ncJMc6B/YCGUXEuIBQCek4xPrYA0AWJ4sZ7AbBTZJ6VUL/Idc5hUekrCIAgxFRJ4gKCAwCAcZG+FBFFFxXl6ORaeRiHLQBZ0YvrYdFf54KfG7fj3DqkRcbCJbiIottUnPcDnDvJV/ZSnVkO+cpeSloOKQmHVC90SHuSopLFbUH2WZIWhfyOhOMCJINSyhgFQCCECSEQoo7dH5U4DsNACA4ARAhhTCBEfc0/64twUEr79x9QUVFFCMnlWurqjlIaItTum0NKQ103hw4dkUiUcc5aWpqammoZYz18M0cJR7HinE+YMHX8+CsAAJwzQtTGxhNbtqy37VaMCQCA0nDw4OGTJ19nGEnGQgAAQsS2Wz/66O3GxtqSlI/tLcKKYvSl0SQcNmzMlCk31NYe2bRp3Z49W13XGjnykmQyfeTI/mi4KS+vnDbtjjD0t2x5a9u2Dw4c2JXJ1A0YMNj3vfr6Y4Qo0nJcgIp2QhkxYkIQ+J98srGlpZEQbc+ej8vLB1x88bjKyur6+qNCiIsuGqWq2qZN644dq9E0PQjEoUP7GhqOa5pOiNKnPNM+NIhyzkwzVV5ekcnU2XZWUXSEEISovv4oQmTAgOpoIzDTTAWBb1mtuq5jTDDGmmaEYZDLtfY1n6Ov3G0UgCQSZYqi2naWcx7ttoMQchwrDINkMk0IYYyFoa+qWjSOhKHPGBOCI4QRwqCPqQ89CkIITdMxJkHgtxfNhhCGYcA50zQj6v5jxw5QSidPvnbKlOlVVcMMw+SchaEPYV9jo49FKwhhCGFkDDoON0IIhLAQgBClru7Y5s1vXnLJlLFjJ40dO8n3nYaGE/v376yrOxKFMxKOC9Z4ACA6pD7bzEf7fwEAMMZHjnxaX3+koqKqX78BlZVV1dVfGjx4+JYt6w8d2tunfNI+BEcUynLOCVHaXUshQLTjKaWhEBE3QFFUSunx4wePHavBGA8adNHVV88cP37KiROHGAsB6CsDTB9aZQ8hdF2LUmoY5sl8OeSca5pBiOI4FqVUUdQoZQ4hVBQ1sijHjtUcO3Zw2LDRpplsaWnEuK80Wl9xSCMULKvVde10uj/GWAgOIWKMplL9MMYtLY2cR3PVRBj6vG3zn+j1G4iim5LvBiTh6CnCGLuuc+LEofLyAUOHjvR9z/OsZLJs+PCxtp2tqzuiKGoY+hdfPGH06MsBAEHg+77jeW5FxcDBg4fbtuU4OVzY3pfS5+iV0cq+fZ8MGnTR1KnTKyqqPM8eOnRkeXnlX/7yjmW1qqoehoFhJCZNunbEiPENDbVB4BlGYujQEYqibd78RhD4fcohhbrer4/5pLSsrN+4cZMHDRqKMclmm/fv33H48KdRlMs51zR96NCR1dXD0ukKQtQw9DKZ+gMHdtfWHu5roWzfgiPigzEqhFAUFQDIGGWMdnydJgSnNMRYIYRE6xjCMBSCK4ra16b89Dk4ADjlY4KTOxyf1uvRT9p/CCGKvNG+1lB9cbJP1M3te39+sddP+wUA+mhVPTnBWErCISXhkJJwSEk4pCQcUhIOqV4mucpeSloOKQmHlIRDSsIhJeGQknBISTikJBxSEg4pCYeUlIRDSsIhJeGQknBInRf9f1pYtIG6CAkVAAAAAElFTkSuQmCC">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Data Manager OS</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#080810;--surf:#0d0d1a;--brd:#181828;--brd2:#2a2a3e;
+  --tx:#d0ccc4;--mt:#555570;--br:#f0ece4;
+}
+html,body{height:100%;background:var(--bg);color:var(--tx);font-family:'DM Mono','Courier New',monospace;overflow:hidden}
+button{font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+::-webkit-scrollbar{width:3px;height:3px}::-webkit-scrollbar-thumb{background:#2a2a3e}
+#app{display:flex;flex-direction:column;height:100vh;height:100dvh}
+#hdr{flex-shrink:0;padding:13px 16px 9px;background:linear-gradient(180deg,#0e0e1c,#080810);border-bottom:1px solid var(--brd);z-index:20}
+#content{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch}
+#nav{flex-shrink:0;display:flex;background:#0a0a14;border-top:1px solid var(--brd);padding-bottom:env(safe-area-inset-bottom)}
+.hdr-ey{font-size:8px;letter-spacing:.35em;color:var(--mt);margin-bottom:4px}
+.hdr-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.hdr-title{font-size:17px;font-weight:700;color:var(--br);font-family:Georgia,serif}
+.hdr-pct{font-size:16px;font-weight:700}
+.hdr-sub{font-size:8px;color:var(--mt);margin-top:3px}
+.prog{height:4px;background:#1a1a2e;border-radius:4px;overflow:hidden}
+.prog-fill{height:100%;background:linear-gradient(90deg,#00C9A7,#F59E0B,#EC4899,#3B82F6,#8B5CF6);transition:width .4s}
+.nb{flex:1;background:none;border:none;border-top:2px solid transparent;color:var(--mt);padding:7px 2px 9px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:8px;letter-spacing:.03em}
+.nb.on{border-top-color:currentColor}
+.nb-icon{font-size:15px;line-height:1}
+.subtabs{display:flex;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--brd);background:#0a0a14}
+.subtabs::-webkit-scrollbar{display:none}
+.stab{flex:1 1 auto;background:none;border:none;border-bottom:2px solid transparent;color:var(--mt);padding:8px 6px 6px;font-size:9px;letter-spacing:.04em;white-space:nowrap}
+.stab.on{border-bottom-color:currentColor}
+.shead{padding:12px 16px 10px}
+.shead-row{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px}
+.shead-title{font-size:14px;font-weight:700;font-family:Georgia,serif}
+.shead-pct{font-size:18px;font-weight:700}
+.shead-sub{font-size:9px;color:var(--mt);margin-top:2px}
+.bar{height:4px;background:#1a1a2e;border-radius:4px;overflow:hidden}
+.bar-fill{height:100%;border-radius:4px;transition:width .35s}
+.ck{display:flex;align-items:flex-start;gap:9px;padding:8px 10px;margin-bottom:4px;border-radius:7px;background:var(--surf);border:1px solid var(--brd);cursor:pointer;transition:all .15s}
+.ck.skip{cursor:default;opacity:.38}
+.ck.done{border-color:rgba(0,201,167,.35)}
+.ck-box{width:15px;height:15px;border-radius:3px;flex-shrink:0;margin-top:2px;border:1.5px solid var(--brd2);display:flex;align-items:center;justify-content:center;transition:all .15s}
+.ck.done .ck-box{background:#00C9A7;border-color:#00C9A7}
+.ck-tick{display:none;font-size:9px;font-weight:900;color:#080810}
+.ck.done .ck-tick{display:block}
+.ck-num{font-size:8px;padding:1px 5px;border-radius:3px;border:1px solid;white-space:nowrap;flex-shrink:0;margin-top:2px;font-family:monospace}
+.ck-title{font-size:12px;font-family:Georgia,serif;line-height:1.35}
+.ck.done .ck-title{text-decoration:line-through;color:var(--mt)}
+.ck-note{font-size:10px;color:#333354;margin-top:2px;line-height:1.4}
+.ck-tier{font-size:7px;letter-spacing:.1em;flex-shrink:0;align-self:flex-start;margin-top:4px}
+.sched-row{display:grid;grid-template-columns:72px 1fr;gap:8px;padding:10px 12px;background:var(--surf);border-radius:7px;margin-bottom:4px;border-left:3px solid;border-top:1px solid var(--brd);border-right:1px solid var(--brd);border-bottom:1px solid var(--brd)}
+.rule-box{margin-top:10px;padding:10px 13px;border-radius:7px;border:1px solid;font-size:11px;line-height:1.6;color:var(--mt)}
+.vtog{display:flex;gap:6px;padding:8px 16px 2px}
+.vbtn{background:none;border:1px solid var(--brd);color:var(--mt);padding:4px 12px;border-radius:4px;font-size:9px;font-family:monospace;letter-spacing:.1em;text-transform:uppercase}
+.vbtn.on{color:var(--br)}
+.tip-box{padding:10px 13px;border-radius:7px;border:1px solid;font-size:11px;line-height:1.65;margin-bottom:4px}
+.pb{padding-bottom:80px}
+.slabel{font-size:8px;letter-spacing:.25em;color:var(--mt);text-transform:uppercase;margin:14px 0 8px}
+/* Gantt */
+.g-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:80px}
+.g-inner{padding:12px 0 0}
+.g-yband{display:flex}
+.g-mc{flex-shrink:0;text-align:center;font-size:9px;font-family:monospace;color:var(--mt);padding:3px 0;border-left:.5px dashed var(--brd)}
+.g-phase-hdr{display:flex;align-items:center;padding:7px 0 3px 8px}
+.g-plbl{font-size:10px;font-weight:500;font-family:monospace}
+.g-track{display:flex;align-items:center;min-height:27px;margin-bottom:2px}
+.g-tlbl{padding-left:8px;padding-right:6px;overflow:hidden}
+.g-tname{font-size:9px;color:#9898b8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g-tdate{font-size:8px;font-family:monospace;color:var(--mt);margin-top:1px}
+.g-barea{flex:1;position:relative;height:27px}
+.g-bar{position:absolute;top:50%;transform:translateY(-50%);border-radius:4px;display:flex;align-items:center;padding-left:5px;overflow:hidden;border:.5px solid}
+.g-exam{position:absolute;font-size:8px;font-family:monospace;padding:1px 4px;border-radius:3px;border:.5px solid;white-space:nowrap;top:50%;transform:translateY(-50%)}
+.g-ms{position:absolute;display:flex;flex-direction:column;align-items:center;gap:2px}
+.g-ms-dot{width:7px;height:7px;border-radius:50%;border:1.5px solid}
+.g-ms-lbl{font-size:8px;font-family:monospace;text-align:center;max-width:58px;line-height:1.3;white-space:nowrap}
+.pcard{display:grid;gap:7px;padding:8px 10px;background:var(--surf);border-radius:7px;margin-bottom:4px;border:1px solid var(--brd)}
+/* Tracker */
+.wk-head{padding:13px 16px 11px;border-bottom:1px solid var(--brd);background:var(--surf)}
+.wk-row{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:7px}
+.wk-ey{font-size:8px;letter-spacing:.2em;margin-bottom:3px}
+.wk-focus{font-size:14px;font-weight:700;font-family:Georgia,serif;line-height:1.2}
+.wk-meta{font-size:9px;color:var(--mt);margin-top:2px}
+.wk-total{font-size:20px;font-weight:700;text-align:right}
+.wk-tgt{font-size:8px;color:var(--mt)}
+.day-list{padding:11px 16px;border-bottom:1px solid var(--brd)}
+.day-row{display:flex;justify-content:space-between;align-items:center;padding:7px 10px 7px 12px;background:var(--surf);border:1px solid var(--brd);border-radius:8px;margin-bottom:5px}
+.day-nm2{font-size:12px;font-family:monospace}
+.day-dt{font-size:9px;color:var(--mt);margin-top:1px}
+.day-ctrl{display:flex;align-items:center;gap:9px}
+.stepbtn{width:42px;height:38px;border-radius:8px;border:1px solid var(--brd2);background:#13131f;color:var(--tx);font-size:19px;line-height:1;display:flex;align-items:center;justify-content:center}
+.stepbtn:active{transform:scale(.93)}
+.day-val{min-width:48px;text-align:center;font-size:15px;font-weight:700;font-family:monospace}
+.tck{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;background:var(--surf);border:1px solid var(--brd);border-radius:7px;margin-bottom:4px;cursor:pointer}
+.tck.done{background:rgba(16,185,129,.07);border-color:rgba(16,185,129,.3)}
+.tckbox{width:14px;height:14px;border-radius:3px;border:1.5px solid var(--brd2);flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center}
+.tck.done .tckbox{background:#10B981;border-color:#10B981}
+.tckmark{display:none;font-size:9px;font-weight:900;color:#080810}
+.tck.done .tckmark{display:block}
+.tck-tx{font-size:12px;color:var(--tx);line-height:1.4}
+.tck.done .tck-tx{text-decoration:line-through;color:var(--mt)}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;padding:11px 16px;border-bottom:1px solid var(--brd)}
+.stat-c{background:var(--surf);border:1px solid var(--brd);border-radius:7px;padding:10px 11px}
+.stat-l{font-size:8px;letter-spacing:.1em;color:var(--mt);margin-bottom:3px}
+.stat-v{font-size:17px;font-weight:700;color:var(--br);font-family:Georgia,serif}
+.stat-s{font-size:8px;color:var(--mt);margin-top:2px}
+/* Momentum */
+.mo-card{margin-bottom:5px;border-radius:8px;border:1px solid var(--brd);background:var(--surf);overflow:hidden;cursor:pointer}
+.mo-card.open{border-color:rgba(245,158,11,.4)}
+.mo-hdr{display:flex;align-items:flex-start;gap:9px;padding:11px 13px}
+.mo-icon{font-size:17px;flex-shrink:0}
+.mo-ph{font-size:8px;letter-spacing:.12em;margin-bottom:2px}
+.mo-title{font-size:12px;font-family:Georgia,serif;color:var(--br);line-height:1.35}
+.mo-arr{color:var(--mt);font-size:13px;flex-shrink:0;margin-top:3px;transition:transform .2s}
+.mo-card.open .mo-arr{transform:rotate(90deg)}
+.mo-body{display:none;padding:0 13px 13px 39px}
+.mo-card.open .mo-body{display:block}
+.mo-txt{font-size:11px;color:var(--mt);line-height:1.75;margin-bottom:9px}
+.mo-act{padding:8px 10px;border-radius:6px;font-size:11px;line-height:1.6}
+.rw-card{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;margin-bottom:4px;border-radius:8px;background:var(--surf);border:1px solid var(--brd);cursor:pointer;transition:all .2s}
+.rw-card.claimed{background:rgba(245,158,11,.08);border-color:rgba(245,158,11,.35)}
+.rw-icon{font-size:19px;flex-shrink:0}
+.rw-title{font-size:12px;font-family:Georgia,serif;color:var(--br);line-height:1.3}
+.rw-card.claimed .rw-title{color:#F59E0B}
+.rw-when{font-size:8px;color:var(--mt);margin-top:2px;font-family:monospace}
+.rw-desc{font-size:11px;color:var(--mt);margin-top:3px;line-height:1.5}
+.rw-val{font-family:monospace;font-size:10px;color:var(--mt);flex-shrink:0}
+.rw-card.claimed .rw-val{color:#F59E0B}
+.rate-bar-row{margin-bottom:9px}
+.income-row{display:grid;grid-template-columns:88px 72px 1fr;gap:6px;align-items:start;padding:8px 10px;background:var(--surf);border:1px solid var(--brd);border-radius:7px;margin-bottom:4px}
+.ret-row{display:grid;grid-template-columns:1fr 56px 80px 72px;gap:5px;align-items:center;padding:8px 10px;background:var(--surf);border:1px solid var(--brd);border-radius:7px;margin-bottom:4px}
+.tax-box{padding:11px 12px;background:#160a08;border:1px solid #3a1a10;border-radius:8px;font-size:10px;color:#c88060;line-height:1.75}
+
+</style>
+</head>
+<body>
+<div id="app">
+  <header id="hdr">
+    <div class="hdr-ey">FREELANCE DATA MANAGER</div>
+    <div class="hdr-row">
+      <div class="hdr-title">Data Manager OS</div>
+      <div class="hdr-pct" id="hdr-pct" style="color:#f0ece4">0%</div>
+    </div>
+    <div class="prog"><div class="prog-fill" id="hdr-bar" style="width:0%"></div></div>
+    <div class="hdr-sub" id="hdr-sub">Progress saves automatically</div>
+  </header>
+  <main id="content"></main>
+  <nav id="nav"></nav>
+</div>
+<script>
+
+// ── DATA ──────────────────────────────────────────────────────────────────────
+const C = {
+  books:"#00C9A7", certs:"#F59E0B", projects:"#EC4899",
+  setup:"#3B82F6", launch:"#8B5CF6", tracker:"#10B981",
+  bg:"#080810", surface:"#0d0d1a", border:"#181828",
+  muted:"#555570", text:"#d0ccc4", bright:"#f0ece4",
+};
+
+const TIERS = {
+  core:{label:"Core",  color:"#00C9A7"},
+  read:{label:"Read",  color:"#3B82F6"},
+  skim:{label:"Skim",  color:"#F59E0B"},
+  skip:{label:"Skip",  color:"#555570"},
+};
+
+// ── BOOKS ─────────────────────────────────────────────────────────────────────
+const BOOKS = [
+  { id:"sql", title:"Learning SQL", author:"Alan Beaulieu", color:C.books, start:"July 2026",
+    schedule:[{w:"Wk 1–2",ch:"Ch 3, 4, 5",note:"Practice every exercise — type, don't copy-paste"},{w:"Wk 3",ch:"Ch 6, 7, 8",note:"Sets, functions, aggregates"},{w:"Wk 4",ch:"Ch 9, 10, 11",note:"Subqueries, joins, CASE logic"},{w:"Wk 5",ch:"Ch 12, 13, 14",note:"Transactions, indexes, views"},{w:"Wk 6",ch:"Ch 16",note:"Go slow — analytic functions are gold. Re-read twice."}],
+    rule:"Type every query yourself. Practice every end-of-chapter exercise on the Chinook database.",
+    chapters:[
+      {id:"sq1",  num:1,  title:"Background",                    tier:"skim", note:"History and context — no SQL code"},
+      {id:"sq2",  num:2,  title:"Creating and Populating a DB",  tier:"skim", note:"Useful if DDL is new to you"},
+      {id:"sq3",  num:3,  title:"Query Primer",                  tier:"core", note:"SELECT fundamentals done right — start here"},
+      {id:"sq4",  num:4,  title:"Filtering",                     tier:"core", note:"WHERE, AND/OR, NULL handling — critical"},
+      {id:"sq5",  num:5,  title:"Querying Multiple Tables",      tier:"core", note:"JOINs — the most important chapter"},
+      {id:"sq6",  num:6,  title:"Working with Sets",             tier:"read", note:"UNION, INTERSECT, EXCEPT"},
+      {id:"sq7",  num:7,  title:"Data Generation & Conversion",  tier:"read", note:"String/date/numeric functions — daily use"},
+      {id:"sq8",  num:8,  title:"Grouping and Aggregates",       tier:"core", note:"GROUP BY, HAVING — aggregations done right"},
+      {id:"sq9",  num:9,  title:"Subqueries",                    tier:"core", note:"Correlated vs non-correlated — know the difference"},
+      {id:"sq10", num:10, title:"Joins Revisited",               tier:"core", note:"Self-joins, cross joins, natural joins"},
+      {id:"sq11", num:11, title:"Conditional Logic",             tier:"core", note:"CASE — used everywhere in client queries"},
+      {id:"sq12", num:12, title:"Transactions",                  tier:"read", note:"Essential for data integrity and ETL work"},
+      {id:"sq13", num:13, title:"Indexes and Constraints",       tier:"read", note:"Clients ask why queries are slow — know this"},
+      {id:"sq14", num:14, title:"Views",                         tier:"read", note:"You will use these constantly on client databases"},
+      {id:"sq15", num:15, title:"Metadata",                      tier:"skim", note:"Interesting, low direct freelance value"},
+      {id:"sq16", num:16, title:"Analytic Functions",            tier:"core", note:"Window functions — this chapter alone is worth buying the book"},
+      {id:"sq17", num:17, title:"Working with Large Databases",  tier:"skim", note:"Skim now, revisit when you hit BigQuery"},
+      {id:"sq18", num:18, title:"SQL and Big Data",              tier:"skip", note:"Outdated — BigQuery docs are far more current"},
+    ]},
+  { id:"kim", title:"The Data Warehouse Toolkit", author:"Kimball & Ross", color:"#F59E0B", start:"August 2026",
+    schedule:[{w:"Wk 1",ch:"Ch 1",note:"Read slowly — draw every diagram by hand"},{w:"Wk 2",ch:"Ch 2",note:"Build retail star schema in dbdiagram.io while reading"},{w:"Wk 3",ch:"Ch 3, 4",note:"Extend schema with inventory and procurement"},{w:"Wk 4",ch:"Ch 5, 6",note:"Order management + conformed dimensions"},{w:"Wk 5",ch:"Ch 11, 16, 17",note:"Snapshots, cubes vs stars, reference chapter"},{w:"Wk 6",ch:"Ch 18, 19, 20",note:"Late arriving data + ETL — overlap with Phase 2"},{w:"Wk 7–8",ch:"Ch 7–15",note:"Skim at your own pace — treat as reference"}],
+    rule:"After every core chapter, open dbdiagram.io and draw the schema from memory. If you cannot draw it, you have not learned it.",
+    chapters:[
+      {id:"k1",  num:1,    title:"Dimensional Modeling Primer",     tier:"core", note:"The manifesto — every concept flows from here"},
+      {id:"k2",  num:2,    title:"Retail Sales",                    tier:"core", note:"Your anchor — mirrors your Ubisoft background"},
+      {id:"k3",  num:3,    title:"Inventory",                       tier:"core", note:"SCDs and accumulating snapshot fact tables"},
+      {id:"k4",  num:4,    title:"Procurement",                     tier:"core", note:"Completes the retail trilogy"},
+      {id:"k5",  num:5,    title:"Order Management",                tier:"read", note:"Directly relevant to your Ubisoft role"},
+      {id:"k6",  num:6,    title:"Human Resources Management",      tier:"read", note:"Teaches conformed dimensions clearly"},
+      {id:"k7",  num:7,    title:"Accounting",                      tier:"skim", note:"Useful context if you get finance clients"},
+      {id:"k8",  num:8,    title:"CRM",                             tier:"skim", note:"Good context, not essential"},
+      {id:"k9",  num:9,    title:"HR Revisited",                    tier:"skim", note:"Diminishing returns after Ch 6"},
+      {id:"k10", num:10,   title:"Financial Services",              tier:"skim", note:"Industry-specific, low freelance value"},
+      {id:"k11", num:11,   title:"Telecommunications",              tier:"read", note:"Best for accumulating snapshot fact tables"},
+      {id:"k12", num:12,   title:"Transportation",                  tier:"skim", note:"Technique variety only"},
+      {id:"k13", num:13,   title:"Education",                       tier:"skim", note:"Technique variety only"},
+      {id:"k14", num:14,   title:"Healthcare",                      tier:"skim", note:"Technique variety only"},
+      {id:"k15", num:15,   title:"Electronic Commerce",             tier:"skim", note:"Interesting but dated"},
+      {id:"k16", num:16,   title:"Star Schemas vs OLAP Cubes",      tier:"read", note:"Clients ask this — know it cold"},
+      {id:"k17", num:17,   title:"Kimball Modeling Techniques",     tier:"read", note:"Bookmark forever — reference before every project"},
+      {id:"k18", num:18,   title:"Late Arriving Dimensions & Facts",tier:"core", note:"Every real-world project has this problem"},
+      {id:"k19", num:19,   title:"ETL Subsystems and Techniques",   tier:"core", note:"Theory meets real pipeline work"},
+      {id:"k20", num:20,   title:"ETL System Design",               tier:"core", note:"Read alongside Phase 2 pipeline work"},
+      {id:"k21", num:21,   title:"Big Data Analytics",              tier:"skim", note:"Outdated — skim intro and conclusion only"},
+      {id:"kab", num:"A–B",title:"Appendices",                      tier:"skip", note:"Reference only — look up when needed"},
+    ]},
+  { id:"py", title:"Python for Data Analysis", author:"Wes McKinney", color:"#3B82F6", start:"October 2026",
+    schedule:[{w:"Wk 1",ch:"Ch 1, 2, 3",note:"Set up environment, get comfortable with Python"},{w:"Wk 2",ch:"Ch 4, 5",note:"NumPy + Pandas core — type every single example"},{w:"Wk 3",ch:"Ch 6, 7",note:"Loading and cleaning — your daily workflow"},{w:"Wk 4",ch:"Ch 8, 10",note:"Wrangling + groupby — build a mini pipeline"},{w:"Wk 5",ch:"Ch 9, 11",note:"Visualisation + time series"},{w:"Wk 6",ch:"Ch 12, 13",note:"Light read — then start Portfolio Project 1"}],
+    rule:"Open Google Colab alongside every chapter. After Ch 7, clean a real messy dataset before moving on.",
+    chapters:[
+      {id:"py1",  num:1,     title:"Preliminaries",                tier:"skim", note:"Setup and context"},
+      {id:"py2",  num:2,     title:"Python Language Basics",       tier:"core", note:"If Python is rusty, do not skip"},
+      {id:"py3",  num:3,     title:"Built-In Data Structures",     tier:"read", note:"Lists, dicts, sets — needed before Pandas"},
+      {id:"py4",  num:4,     title:"NumPy Basics",                 tier:"core", note:"Foundation for Pandas — arrays, indexing"},
+      {id:"py5",  num:5,     title:"Getting Started with Pandas",  tier:"core", note:"The most important chapter — read it twice"},
+      {id:"py6",  num:6,     title:"Data Loading, Storage, Formats",tier:"core",note:"CSVs, Excel, JSON — your daily workflow"},
+      {id:"py7",  num:7,     title:"Data Cleaning and Preparation",tier:"core", note:"Missing values, duplicates — your bread and butter"},
+      {id:"py8",  num:8,     title:"Data Wrangling",               tier:"core", note:"Merge, join, reshape, pivot — critical"},
+      {id:"py9",  num:9,     title:"Plotting and Visualization",   tier:"read", note:"Matplotlib basics for portfolio projects"},
+      {id:"py10", num:10,    title:"Data Aggregation & Grouping",  tier:"core", note:"groupby, agg, apply — used constantly"},
+      {id:"py11", num:11,    title:"Time Series",                  tier:"read", note:"Retail data is almost always time-based"},
+      {id:"py12", num:12,    title:"Introduction to Modeling Libs",tier:"read", note:"Light intro — do not go deep yet"},
+      {id:"py13", num:13,    title:"Data Analysis Examples",       tier:"skim", note:"Reference, not study"},
+      {id:"py14", num:"14+", title:"Appendices & NumPy Internals", tier:"skip", note:"Not relevant for data management freelance work"},
+    ]},
+  { id:"reis", title:"Fundamentals of Data Engineering", author:"Reis & Housley", color:"#EC4899", start:"December 2026",
+    schedule:[{w:"Wk 1",ch:"Ch 1, 2",note:"Read back-to-back in one sitting"},{w:"Wk 2",ch:"Ch 3, 4",note:"Draw tradeoff diagrams in your notebook as you read"},{w:"Wk 3",ch:"Ch 5, 6",note:"Map each concept to a tool you already know"},{w:"Wk 4",ch:"Ch 7, 8",note:"Build Portfolio Project 3 in parallel with these chapters"},{w:"Wk 5",ch:"Ch 9, 10",note:"Write a 1-page GDPR policy template for future clients"},{w:"Wk 6",ch:"Ch 11",note:"Light skim — then write a lifecycle summary in your own words"}],
+    rule:"After Ch 6, close the book and write a one-page lifecycle summary from memory. If you cannot, re-read chapters 1–6.",
+    chapters:[
+      {id:"r1",  num:1,    title:"Data Engineering Described",       tier:"core", note:"Defines the role — read on day one of Phase 2"},
+      {id:"r2",  num:2,    title:"The Data Engineering Lifecycle",   tier:"core", note:"Core mental model — internalize this fully"},
+      {id:"r3",  num:3,    title:"Designing Good Data Architecture", tier:"core", note:"Tradeoffs, reversible vs irreversible decisions"},
+      {id:"r4",  num:4,    title:"Choosing Technologies",            tier:"read", note:"Framework for tool decisions — client-relevant"},
+      {id:"r5",  num:5,    title:"Data Generation in Source Systems",tier:"core", note:"APIs, transactional DBs, event streams"},
+      {id:"r6",  num:6,    title:"Storage",                          tier:"core", note:"Lakes, warehouses, lakehouses — clients ask this"},
+      {id:"r7",  num:7,    title:"Ingestion",                        tier:"core", note:"Batch vs streaming, ETL vs ELT — practical heart"},
+      {id:"r8",  num:8,    title:"Transformation",                   tier:"core", note:"dbt, SQL transforms — ties directly to dbt cert"},
+      {id:"r9",  num:9,    title:"Serving Data for Analytics",       tier:"read", note:"Dashboards, APIs, reverse ETL to CRMs"},
+      {id:"r10", num:10,   title:"Security and Privacy",             tier:"read", note:"GDPR — critical for Paris-based work"},
+      {id:"r11", num:11,   title:"The Future of Data Engineering",   tier:"skim", note:"Speculative — read intro and conclusion only"},
+      {id:"rab", num:"A–B",title:"Appendices",                       tier:"skip", note:"Too infrastructure-specific — reference only"},
+    ]},
+  { id:"r4ds", title:"R (tidyverse)", author:"Wickham — R for Data Science, 2e (free at r4ds.hadley.nz)", color:"#84CC16", start:"December 2026",
+    schedule:[{w:"Wk 1",ch:"Setup + dplyr",note:"Install R + RStudio, then data transformation — this is Pandas in different clothes"},{w:"Wk 2",ch:"tidyr + joins",note:"Pivoting and joining — map each verb to its Pandas equivalent"},{w:"Wk 3",ch:"ggplot2",note:"The one thing R does better than Python — learn the grammar of graphics properly"},{w:"Wk 4",ch:"Mini-project",note:"Redo your Project 4 RFM analysis entirely in R — proof of translation"}],
+    rule:"Translate, don't relearn. Every session, redo one thing you already did in Pandas. You are adding a dialect, not a language.",
+    chapters:[
+      {id:"r4ds1", num:1, title:"Setup: R, RStudio, tidyverse",       tier:"core", note:"install.packages('tidyverse') — 30 minutes, done"},
+      {id:"r4ds2", num:2, title:"Data transformation (dplyr)",        tier:"core", note:"filter, select, mutate, summarise, group_by — your Pandas vocabulary in R"},
+      {id:"r4ds3", num:3, title:"Data tidying (tidyr)",               tier:"core", note:"pivot_longer / pivot_wider — same as melt/pivot in Pandas"},
+      {id:"r4ds4", num:4, title:"Data import (readr)",                tier:"read", note:"read_csv and friends — quick chapter"},
+      {id:"r4ds5", num:5, title:"Joins",                              tier:"core", note:"left_join, inner_join — you already know the theory cold from SQL"},
+      {id:"r4ds6", num:6, title:"Visualization (ggplot2)",            tier:"core", note:"R's killer feature — aes(), geoms, facets. Worth real time."},
+      {id:"r4ds7", num:7, title:"Strings, factors, dates",            tier:"read", note:"stringr, forcats, lubridate — skim then use as reference"},
+      {id:"r4ds8", num:8, title:"Communicate (Quarto)",               tier:"skim", note:"R Markdown successor — know it exists, learn if a client needs it"},
+    ]},
+];
+
+// ── CERTIFICATIONS ────────────────────────────────────────────────────────────
+const CERTS = [
+  { id:"gda", title:"Google Data Analytics Certificate", provider:"Coursera", color:C.certs, cost:"~$150", start:"September 2026",
+    tip:"Treat the capstone exactly like a real client project — spend at least 20 hours on it. This becomes your first portfolio piece.",
+    modules:[
+      {id:"gda1", num:1, title:"Foundations: Data, Data, Everywhere",          note:"Data analyst role, analytical thinking, tools overview — foundation for everything"},
+      {id:"gda2", num:2, title:"Ask Questions to Make Data-Driven Decisions",  note:"SMART questions, structured problem-solving, spreadsheet basics — more useful than it sounds"},
+      {id:"gda3", num:3, title:"Prepare Data for Exploration",                 note:"Data types, bias, credibility, organising — move quickly if you already know SQL"},
+      {id:"gda4", num:4, title:"Process Data from Dirty to Clean",             note:"SQL cleaning, data integrity, verification — connects directly to your LeetCode SQL practice"},
+      {id:"gda5", num:5, title:"Analyze Data to Answer Questions",             note:"SQL aggregation, temp tables, pivot in Sheets — practice the SQL exercises especially"},
+      {id:"gda6", num:6, title:"Share Data Through the Art of Visualization",  note:"Tableau basics, data storytelling, presentations — design principles apply to Power BI reports"},
+      {id:"gda7", num:7, title:"Data Analysis with R Programming",             note:"R language, ggplot2, R Markdown — this module now feeds directly into your R block in December"},
+      {id:"gda8", num:8, title:"Google DA Capstone — Complete a Case Study",   note:"THE most important module — choose a case, clean it, analyse it, build visuals, write full report"},
+    ]},
+  { id:"pl300", title:"Microsoft PL-300", provider:"Power BI Data Analyst", color:"#F97316", cost:"$165 exam", start:"December 2026",
+    tip:"Study the Deployment domain more than feels necessary. Most candidates underweight it and it's often the margin between pass and fail.",
+    modules:[
+      {id:"pl1", num:"1", title:"Domain 1: Prepare the Data (20–25%)",           note:"Connect sources, profile data, clean/transform in Power Query, design data model"},
+      {id:"pl2", num:"2", title:"Domain 2: Model the Data (25–30%)",             note:"Relationships, DAX measures (CALCULATE, time intelligence), optimise performance"},
+      {id:"pl3", num:"3", title:"Domain 3: Visualize & Analyze Data (25–30%)",  note:"Reports, dashboards, bookmarks, drill-through, AI visuals, decomposition tree"},
+      {id:"pl4", num:"4", title:"Domain 4: Deploy & Maintain Assets (15–20%)",  note:"Power BI Service, workspaces, deployment pipelines, scheduled refresh, RLS — do not underestimate"},
+      {id:"pl5", num:"5", title:"Microsoft Learn PL-300 path — all modules",    note:"Free, official, structured — every lab and knowledge check. This is your primary material."},
+      {id:"pl6", num:"6", title:"Udemy course (top-rated, buy on sale ~$15)",   note:"Video explanation for tricky DAX and deployment topics. Watch in parallel with Microsoft Learn."},
+      {id:"pl7", num:"7", title:"Practice exam 1 on ExamTopics (free)",         note:"First full practice run — identify all weak areas before you study further"},
+      {id:"pl8", num:"8", title:"Practice exam 2 on MeasureUp (~$99)",          note:"Most realistic simulation of the real exam — score 85%+ before booking"},
+      {id:"pl9", num:"9", title:"Practice exam 3 on MeasureUp (different set)", note:"Score 85%+ on both MeasureUp runs before booking. Different days, full timed conditions."},
+      {id:"pl10",num:"✓", title:"Pass PL-300 — 700/1000 to pass",               note:"Book at pearsonvue.com — add badge to LinkedIn immediately after passing"},
+    ]},
+  { id:"dbt", title:"dbt Analytics Engineering Certification", provider:"dbt Labs (Free)", color:C.certs, cost:"Free", start:"March 2027",
+    tip:"You need to have actually built a dbt project before taking the exam — not just read about it. Build on BigQuery first.",
+    modules:[
+      {id:"dbt1", num:1, title:"dbt Fundamentals — Introduction",    note:"What dbt does, how it fits into the data stack, project structure and profiles"},
+      {id:"dbt2", num:2, title:"dbt Fundamentals — Models",          note:"SQL SELECT as models, ref() function, materializations (table, view, incremental, ephemeral)"},
+      {id:"dbt3", num:3, title:"dbt Fundamentals — Sources",         note:"Declaring raw data inputs in schema.yml, source() function, freshness checks"},
+      {id:"dbt4", num:4, title:"dbt Fundamentals — Tests",           note:"not_null, unique, accepted_values, relationships — add these to EVERY model, every time"},
+      {id:"dbt5", num:5, title:"dbt Fundamentals — Documentation",   note:"schema.yml descriptions, doc blocks, dbt docs generate + dbt docs serve"},
+      {id:"dbt6", num:6, title:"dbt Fundamentals — Deployment",      note:"dbt Cloud jobs, scheduling, CI/CD basics — understand even if you use dbt Core locally"},
+      {id:"dbt7", num:7, title:"Build a real dbt project on BigQuery",note:"Staging + intermediate + mart layers, 5+ models, all tests passing, docs generated"},
+      {id:"dbt8", num:8, title:"Pass dbt Certification Exam",         note:"Free exam on dbt Learn — no time limit — add badge to LinkedIn after passing"},
+    ]},
+  { id:"aws", title:"AWS Cloud Practitioner (Optional)", provider:"AWS Skill Builder", color:"#6B7280", cost:"$100 exam", start:"April 2027",
+    tip:"This is optional — only pursue if you're starting to get clients with AWS infrastructure. Don't let it delay the freelance launch.",
+    modules:[
+      {id:"aws1", num:1, title:"Domain 1: Cloud Concepts (26%)",               note:"Cloud definition, six advantages, deployment models (public/private/hybrid), IaaS/PaaS/SaaS"},
+      {id:"aws2", num:2, title:"Domain 2: Security & Compliance (25%)",        note:"Shared Responsibility Model, IAM basics, MFA, CloudTrail, encryption, compliance programs"},
+      {id:"aws3", num:3, title:"Domain 3: Cloud Technology & Services (33%)",  note:"EC2, S3, RDS, Lambda, VPC, CloudFormation — know what each does, not deep implementation"},
+      {id:"aws4", num:4, title:"Domain 3: Analytics Services (within D3)",     note:"Athena, Redshift, Glue, QuickSight — know these specifically as a data professional"},
+      {id:"aws5", num:5, title:"Domain 4: Billing & Pricing (16%)",            note:"Pricing models (on-demand, reserved, spot), Cost Explorer, Budgets, support plan tiers"},
+      {id:"aws6", num:6, title:"AWS Skill Builder — Cloud Practitioner Essentials",note:"Official free course — covers all four domains with labs"},
+      {id:"aws7", num:7, title:"Practice exam 1 on ExamPro (free tier)",       note:"Score 90%+ before booking the real exam"},
+      {id:"aws8", num:8, title:"Pass AWS CCP Exam",                            note:"700/1000 to pass — book at Pearson VUE or online proctored"},
+    ]},
+];
+
+// ── PORTFOLIO PROJECTS ────────────────────────────────────────────────────────
+const PROJECTS = [
+  { id:"p1", title:"Retail Sales Dashboard", color:C.projects, tech:"Power BI · Python · PostgreSQL", duration:"20–25 hrs", anchor:true,
+    why:"This is your anchor project — it directly mirrors the most common client brief and uses your Ubisoft retail background.",
+    dataset:"Kaggle: Superstore Sales (9,994 orders, 21 columns, 4 years, 3 categories, 4 regions)",
+    steps:[
+      {id:"p1a", num:1,  title:"Download Superstore dataset from Kaggle",               note:"kaggle.com → search 'Superstore Sales' → download Orders.csv"},
+      {id:"p1b", num:2,  title:"Profile the raw data in a Jupyter notebook",            note:"df.info(), df.describe(), df.isnull().sum(), df.duplicated().sum()"},
+      {id:"p1c", num:3,  title:"Clean: fix date types, categories, negative values",   note:"pd.to_datetime(), standardise Region values, flag rows where Profit < -500"},
+      {id:"p1d", num:4,  title:"Design star schema in dbdiagram.io",                   note:"fact_sales + dim_date + dim_product + dim_customer + dim_geography"},
+      {id:"p1e", num:5,  title:"Load cleaned data to PostgreSQL using SQLAlchemy",     note:"Create tables with proper types and constraints, load with pd.to_sql()"},
+      {id:"p1f", num:6,  title:"Connect Power BI to PostgreSQL",                       note:"Get Data → PostgreSQL → import all 5 schema tables → build relationships in Model view"},
+      {id:"p1g", num:7,  title:"Write 8 DAX measures from memory",                     note:"Total Sales, Total Profit, Margin %, YoY Growth, YTD Sales, MoM%, Avg Order Value, Customer Count"},
+      {id:"p1h", num:8,  title:"Build 4-page report",                                  note:"P1: Executive overview (KPIs, trend, map) · P2: Products · P3: Customers · P4: YoY trends"},
+      {id:"p1i", num:9,  title:"Add slicers: date range, region, category",            note:"Every number on the dashboard should respond to at least 2 slicers"},
+      {id:"p1j", num:10, title:"Write 1.5-page case study",                            note:"Problem → data → approach → 5 key findings with numbers → 3 business recommendations"},
+      {id:"p1k", num:11, title:"Publish to Power BI Public Gallery + GitHub",          note:"GitHub: include .pbix, Python script, SQL schema, case study PDF, README"},
+      {id:"p1l", num:12, title:"Post on LinkedIn with screenshot + 3 headline findings",note:"Hashtags: #PowerBI #RetailAnalytics #DataAnalytics — tag Power BI"},
+    ]},
+  { id:"p2", title:"Data Quality Audit", color:"#F97316", tech:"Python · Pandas · YData Profiling", duration:"15–20 hrs", anchor:false,
+    why:"This project directly maps to your Data Health Check service offering — show it to every prospect who says 'our data is a mess'.",
+    dataset:"Kaggle: Online Retail II UCI (541,909 rows, real-world issues pre-built in)",
+    steps:[
+      {id:"p2a", num:1, title:"Download Online Retail II dataset from Kaggle",         note:"Known issues: negative quantities, null CustomerIDs (~24%), non-product StockCodes"},
+      {id:"p2b", num:2, title:"Run YData Profiling: ProfileReport(df).to_file()",     note:"pip install ydata-profiling — generates detailed HTML report automatically"},
+      {id:"p2c", num:3, title:"Manually catalogue every issue found",                  note:"Type · Description · Severity (Critical/High/Med/Low) · Affected rows · Column"},
+      {id:"p2d", num:4, title:"Calculate initial data quality score",                  note:"(Clean rows / Total rows) × 100 — separately for each dimension (completeness, validity, etc.)"},
+      {id:"p2e", num:5, title:"Write a named cleaning function for each issue type",   note:"def handle_negative_quantities(df): ... — one function per issue, fully commented"},
+      {id:"p2f", num:6, title:"Run all functions in sequence, log rows affected",      note:"Before count → run function → after count → log to a cleaning_log DataFrame"},
+      {id:"p2g", num:7, title:"Build before/after comparison table",                   note:"Row count, null count, duplicate count, valid values — before vs after"},
+      {id:"p2h", num:8, title:"Write 1-page Data Quality Report PDF",                  note:"Executive summary score · Issue catalogue · Before/after · Reusable scorecard template"},
+      {id:"p2i", num:9, title:"Push to GitHub with README as 'Data Health Check' demo",note:"This GitHub repo becomes the template you show prospects who say their data is messy"},
+      {id:"p2j", num:10,title:"Add a BPMN process-flow diagram of the audit",          note:"Map the audit as a formal flow in diagrams.net: intake → profile → catalogue → fix → verify → report. Covers the 'design process flows' JD skill."},
+    ]},
+  { id:"p3", title:"Automated ETL Pipeline", color:C.setup, tech:"Python · GitHub Actions · SQL", duration:"25–30 hrs", anchor:false,
+    why:"A pipeline with 30+ days of GitHub Actions run history proves you build things that work without hand-holding — no certification does this.",
+    dataset:"Open-Meteo API (free, no key, Paris weather — open-meteo.com/v1/forecast)",
+    steps:[
+      {id:"p3a", num:1,  title:"Choose Open-Meteo as source",                         note:"Endpoint: api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&daily=temperature_2m_max,precipitation_sum"},
+      {id:"p3b", num:2,  title:"Write extract.py with error handling + pagination",   note:"requests.get() with timeout=10, retry on 429/503, raise_for_status()"},
+      {id:"p3c", num:3,  title:"Write transform.py with Pandas cleaning",             note:"Flatten JSON response → clean column names → convert types → validate expected columns"},
+      {id:"p3d", num:4,  title:"Write load.py with incremental loading",              note:"Check last loaded date → only insert rows newer than last run (watermark pattern)"},
+      {id:"p3e", num:5,  title:"Add structured logging with Python logging module",   note:"Log each run: rows extracted, rows loaded, any errors — save to logs/pipeline.log"},
+      {id:"p3f", num:6,  title:"Add email alert if pipeline fails",                   note:"smtplib: if exception → send email with error traceback — tests your error handling"},
+      {id:"p3g", num:7,  title:"Move credentials to .env file (python-dotenv)",       note:"pip install python-dotenv — never hardcode credentials in any file"},
+      {id:"p3h", num:8,  title:"Write GitHub Actions workflow YAML",                  note:"on: schedule: cron: '0 6 * * *' — runs daily at 6am UTC, all logs in Actions tab"},
+      {id:"p3i", num:9,  title:"Add status badge to README",                          note:"![Pipeline](github.com/USER/REPO/actions/workflows/pipeline.yml/badge.svg)"},
+      {id:"p3j", num:10, title:"Connect DB to Looker Studio or Power BI",             note:"Build a live dashboard on top of the pipeline — demonstrates the full value chain"},
+      {id:"p3k", num:11, title:"Let it run 7+ days — screenshot the run history",    note:"Actions tab showing 7+ consecutive green checkmarks = most convincing portfolio proof"},
+    ]},
+  { id:"p4", title:"Customer Segmentation (RFM)", color:C.launch, tech:"Python · Seaborn · Executive Summary", duration:"20–25 hrs", anchor:false,
+    why:"RFM analysis is a proven, well-understood framework that clients immediately recognise as actionable — not just a 'nice chart'.",
+    dataset:"Kaggle: Online Retail II UCI (same dataset as Project 2 — you already know it)",
+    steps:[
+      {id:"p4a", num:1, title:"Load and clean the Online Retail II dataset",          note:"Reuse your cleaning script from Project 2 — shows discipline and efficiency"},
+      {id:"p4b", num:2, title:"Calculate Recency per customer",                       note:"Days since last purchase: snapshot_date - max(InvoiceDate) per CustomerID"},
+      {id:"p4c", num:3, title:"Calculate Frequency per customer",                     note:"Count distinct InvoiceNo per CustomerID (not rows — one invoice has many items)"},
+      {id:"p4d", num:4, title:"Calculate Monetary per customer",                      note:"Sum of (Quantity × UnitPrice) per CustomerID — exclude returns (Quantity < 0)"},
+      {id:"p4e", num:5, title:"Score R, F, M each 1–5 using pd.qcut()",              note:"5 = best for each. Recency: lower days = score 5. Frequency and Monetary: higher = score 5."},
+      {id:"p4f", num:6, title:"Build RFM_Score column (concatenate R+F+M scores)",   note:"'555' = Champion. '111' = Lost. Define clear rules for 6+ segments."},
+      {id:"p4g", num:7, title:"Label segments: Champions, Loyal, At-Risk, Lost...",  note:"Champions: R≥4, F≥4. At-Risk: R≤2, F≥3. Lost: R=1, F=1. Use your judgment."},
+      {id:"p4h", num:8, title:"Visualise: segment bar chart + RFM heatmap",          note:"seaborn.heatmap for score distribution, bar chart for segment sizes"},
+      {id:"p4i", num:9, title:"Write 1-page executive summary (non-technical)",      note:"What each segment means in plain English — and what to do about each one"},
+      {id:"p4j", num:10,title:"Bonus: replicate the full analysis in R",             note:"December R block deliverable — same RFM, done in dplyr + ggplot2. One repo, two languages = rare CV proof."},
+    ]},
+  { id:"p5", title:"Real Client Engagement (Project 5)", color:"#10B981", tech:"Real business · Any tools", duration:"30–40 hrs", anchor:false,
+    why:"One real testimonial from a real client is more credible than five polished synthetic projects. This closes deals.",
+    dataset:"Your client's actual data — any format, any mess",
+    steps:[
+      {id:"p5a", num:1, title:"Find a real client",                                   note:"Options: DataKind.org volunteer, Catchafire.org, local Paris business, a friend's side project"},
+      {id:"p5b", num:2, title:"Send outreach email (3 sentences max)",               note:"Who you are · What you will deliver for free · Why (portfolio + testimonial) · One clear ask"},
+      {id:"p5c", num:3, title:"Run 30-minute discovery call",                         note:"What data do they have? What question can they not answer? What would perfect look like?"},
+      {id:"p5d", num:4, title:"Write a 1-page scope document",                        note:"What you will deliver · What you will NOT deliver · Timeline · What you need from them"},
+      {id:"p5e", num:5, title:"Deliver the project to a professional standard",       note:"Whatever solves their problem: dashboard, cleaned database, or automated report"},
+      {id:"p5f", num:6, title:"Run a 30-minute delivery call",                        note:"Walk them through the deliverable live — collect immediate feedback while it is fresh"},
+      {id:"p5g", num:7, title:"Request a written testimonial (2–3 sentences)",        note:"Ask specifically: 'Could you write 2–3 sentences on what I delivered and the impact?'"},
+      {id:"p5h", num:8, title:"Write a case study for your Notion portfolio",         note:"Problem → approach → result → client quote. Keep client name anonymous if needed."},
+    ]},
+];
+
+// ── TOOL SETUP ────────────────────────────────────────────────────────────────
+const SETUP = [
+  { id:"s5", title:"GitHub Portfolio", color:"#6B7280", when:"Step 1 — Before July 1, 2026",
+    steps:[
+      {id:"s5a", num:1, title:"Create account at github.com",                     note:"Use a professional username — this is permanently public-facing"},
+      {id:"s5b", num:2, title:"Install Git on your machine",                      note:"git-scm.com/downloads — verify with: git --version in terminal"},
+      {id:"s5c", num:3, title:"Configure Git identity",                           note:"git config --global user.name 'Your Name'; git config --global user.email 'you@email.com'"},
+      {id:"s5d", num:4, title:"Create profile README repository",                 note:"New repo with exact same name as your username — add README.md — it appears on your profile"},
+      {id:"s5e", num:5, title:"Write professional bio in README.md",              note:"Name · Title · Location (Paris, France) · Skills · Links to portfolio and certifications"},
+      {id:"s5f", num:6, title:"Create first project repository: 'retail-dashboard'",note:"Public repo + Python .gitignore + descriptive README · Push your first commit"},
+      {id:"s5g", num:7, title:"Pin your best repos to your profile",             note:"Profile → Customize your pins → show your 3–5 strongest projects"},
+    ]},
+  { id:"s1", title:"Python Environment (Anaconda)", color:C.setup, when:"Step 2 — Before July 1, 2026",
+    steps:[
+      {id:"s1a", num:1, title:"Download Anaconda at anaconda.com/download",         note:"Includes Python 3.11, Jupyter, and 250+ data science packages — recommended for beginners"},
+      {id:"s1b", num:2, title:"Run the installer with default settings",             note:"On Windows: do NOT add to PATH — Anaconda Prompt manages this. On Mac: open .pkg"},
+      {id:"s1c", num:3, title:"Open Anaconda Prompt and create a project environment",note:"conda create -n datamanager python=3.11 — then: conda activate datamanager"},
+      {id:"s1d", num:4, title:"Install key packages",                               note:"pip install pandas numpy openpyxl matplotlib seaborn requests python-dotenv sqlalchemy"},
+      {id:"s1e", num:5, title:"Launch Jupyter Lab",                                 note:"jupyter lab — opens in browser. Create a new notebook. Type: import pandas as pd"},
+      {id:"s1f", num:6, title:"Verify: import pandas and print version",            note:"import pandas as pd; print(pd.__version__) — if this runs clean, you are ready"},
+    ]},
+  { id:"s2", title:"Google Colab (Cloud Python)", color:"#F97316", when:"Step 3 — Before July 1, 2026",
+    steps:[
+      {id:"s2a", num:1, title:"Go to colab.research.google.com",                   note:"Free cloud Jupyter notebooks — no local setup, runs entirely in browser"},
+      {id:"s2b", num:2, title:"Sign in with your Google account",                  note:"Same account you will use for BigQuery and Looker Studio"},
+      {id:"s2c", num:3, title:"Create a new notebook — rename to 'Practice'",      note:"File → New notebook → click the title to rename it"},
+      {id:"s2d", num:4, title:"Mount Google Drive for persistent storage",          note:"from google.colab import drive; drive.mount('/content/drive')"},
+      {id:"s2e", num:5, title:"Run a Pandas test",                                 note:"import pandas as pd; df = pd.DataFrame({'a':[1,2,3]}); print(df) — should work immediately"},
+      {id:"s2f", num:6, title:"Save a template notebook to Drive",                 note:"File → Save a copy in Drive — this becomes your standard analysis template"},
+    ]},
+  { id:"s6", title:"dbdiagram.io (Schema Design)", color:"#EC4899", when:"Step 4 — Before August 2026",
+    steps:[
+      {id:"s6a", num:1, title:"Go to dbdiagram.io and create free account",       note:"Used for drawing all database schemas throughout the roadmap — essential for data modelling"},
+      {id:"s6b", num:2, title:"Learn DBML syntax in 5 minutes",                  note:"Table orders { id int [pk, increment]; customer_id int [ref: > customers.id]; amount decimal }"},
+      {id:"s6c", num:3, title:"Draw your first ER diagram",                      note:"Students → Enrollments ← Courses. Three tables, two relationships — practice DBML notation."},
+      {id:"s6d", num:4, title:"Build the Kimball retail star schema",             note:"fact_sales connected to dim_date, dim_product, dim_customer, dim_geography — 5 tables"},
+      {id:"s6e", num:5, title:"Export schema as PNG for portfolio",              note:"Share → Export to PNG — add every schema diagram to your GitHub repos"},
+      {id:"s6f", num:6, title:"Learn BPMN basics (events, tasks, gateways)",     note:"Job-spec gap: 1-hour primer on formal process flow notation — bpmn.org quick guide or a YouTube crash course"},
+      {id:"s6g", num:7, title:"Map one real process flow in draw.io",            note:"E.g. the PeopleSoft referential-data update flow from your current job — portfolio artifact + interview story"},
+    ]},
+  { id:"bpmn", title:"BPMN Process Flows (diagrams.net)", color:"#A78BFA", when:"Step 4b — Before August 2026",
+    steps:[
+      {id:"bpmn1", num:1, title:"Open app.diagrams.net (free, no account)",        note:"Enable the BPMN shape library: More Shapes → Business → BPMN 2.0"},
+      {id:"bpmn2", num:2, title:"Learn the 5 core BPMN symbols",                   note:"Events (circles) · Tasks (rounded boxes) · Gateways (diamonds) · Pools/lanes (who does it) · Sequence flows (arrows)"},
+      {id:"bpmn3", num:3, title:"Map a real process from your Ubisoft work",       note:"E.g. the référentiel/master-data update flow: request → validate → update → notify. You know the substance — this adds the notation."},
+      {id:"bpmn4", num:4, title:"Map a data flow end to end",                      note:"Source systems → ETL → warehouse → dashboard, with a gateway for quality checks. This is the JD's 'processing flows' skill, literally."},
+      {id:"bpmn5", num:5, title:"Export both diagrams as PNG to GitHub",           note:"Two clean BPMN diagrams in a repo = visible proof of 'ability to design process flows' on your portfolio"},
+    ]},
+  { id:"s3", title:"Power BI Desktop", color:C.certs, when:"Step 5 — Before October 2026",
+    steps:[
+      {id:"s3a", num:1, title:"Download Power BI Desktop (free)",                  note:"microsoft.com/en-us/power-platform/products/power-bi/desktop — Windows only"},
+      {id:"s3b", num:2, title:"Note: requires Windows",                            note:"If on Mac: use Parallels, UTM, or a Windows VM. Power BI Desktop only runs on Windows."},
+      {id:"s3c", num:3, title:"Sign in with a free Microsoft account",             note:"account.microsoft.com — create one if needed. Do NOT sign up for Power BI Pro."},
+      {id:"s3d", num:4, title:"Connect to the Superstore CSV file",               note:"Home → Get Data → Text/CSV → load Orders.csv → verify column types in preview"},
+      {id:"s3e", num:5, title:"Build your first visual (clustered bar chart)",    note:"Drag Category to X-axis, Sales to Y-axis — done. This is how Power BI works."},
+      {id:"s3f", num:6, title:"Publish a report to Power BI Service",             note:"Home → Publish → sign in → choose 'My Workspace' — now it lives in the cloud"},
+      {id:"s3g", num:7, title:"Set up scheduled refresh in Power BI Service",     note:"Dataset settings → Scheduled refresh → add your data credentials → set daily refresh"},
+    ]},
+  { id:"s4", title:"Google BigQuery Sandbox", color:"#4285F4", when:"Step 6 — Before October 2026",
+    steps:[
+      {id:"s4a", num:1, title:"Go to console.cloud.google.com and sign in",        note:"Your Google account. No credit card needed for the BigQuery sandbox."},
+      {id:"s4b", num:2, title:"Create a new project: 'data-manager-portfolio'",   note:"Top bar → project dropdown → New Project → name it → Create"},
+      {id:"s4c", num:3, title:"Navigate to BigQuery in the left menu",            note:"Or: search 'BigQuery' in the top search bar"},
+      {id:"s4d", num:4, title:"Run first query on a public dataset",              note:"SELECT * FROM `bigquery-public-data.usa_names.usa_1910_2013` LIMIT 10 — free"},
+      {id:"s4e", num:5, title:"Load a CSV file into a BigQuery table",            note:"+ Add Data → Create table → Upload → select your CSV → enable schema auto-detect"},
+      {id:"s4f", num:6, title:"Connect BigQuery to Looker Studio",               note:"datastudio.google.com → Create → Data source → BigQuery → select your table"},
+      {id:"s4g", num:7, title:"Connect BigQuery to Power BI (ODBC)",             note:"Install Simba ODBC driver for BigQuery → Power BI Get Data → ODBC → enter connection string"},
+    ]},
+  { id:"snow", title:"Snowflake Trial", color:"#29B5E8", when:"Step 6b — Before January 2027",
+    steps:[
+      {id:"snow1", num:1, title:"Create a 30-day free trial at signup.snowflake.com", note:"Choose Standard edition + a European region. Trial credits are generous — no spend needed."},
+      {id:"snow2", num:2, title:"Tour Snowsight: worksheets, databases, warehouses",   note:"A 'warehouse' here = compute, not storage. This naming trips everyone up once — get it now."},
+      {id:"snow3", num:3, title:"Load the Superstore CSV via Snowsight",               note:"Data → Add Data → Load file into a new table — same dataset you used everywhere else"},
+      {id:"snow4", num:4, title:"Re-run 5 of your BigQuery queries on Snowflake",      note:"The SQL is ~95% identical. The point of this step is to *feel* how transferable it is."},
+      {id:"snow5", num:5, title:"Learn warehouse sizing + auto-suspend",               note:"XS vs S vs M, auto-suspend after 60s — this is the cost model clients always ask about"},
+      {id:"snow6", num:6, title:"Connect Power BI to Snowflake (native connector)",    note:"Get Data → Snowflake → server URL + warehouse name. One dashboard on Snowflake = CV line earned."},
+      {id:"snow7", num:7, title:"Optional: point a dbt project at Snowflake",          note:"pip install dbt-snowflake — reuse your BigQuery dbt project with a new profile. Strong combo."},
+    ]},
+  { id:"s8", title:"R Basics (RStudio)", color:"#10B981", when:"Step 8 — January 2027 (after Python)",
+    steps:[
+      {id:"s8a", num:1, title:"Install R + RStudio Desktop",                    note:"posit.co/download — job-spec gap: many data-steward roles ask for R alongside SQL"},
+      {id:"s8b", num:2, title:"Run the swirl interactive basics course",         note:"install.packages(\"swirl\"); library(swirl); swirl() — R syntax fundamentals in-console"},
+      {id:"s8c", num:3, title:"Translate 10 Pandas operations to dplyr",         note:"filter, mutate, group_by + summarise, left_join — your Python knowledge transfers almost 1:1"},
+      {id:"s8d", num:4, title:"Rebuild one Superstore chart in ggplot2",         note:"Same data as Project 1 — bar chart of sales by category, properly themed"},
+      {id:"s8e", num:5, title:"Push an R Markdown notebook to GitHub",           note:"One .Rmd: load → clean → chart → commentary — proof of R on your profile"},
+    ]},
+  { id:"s7", title:"dbt Core (Local Setup)", color:C.certs, when:"Step 7 — Before February 2027",
+    steps:[
+      {id:"s7a", num:1, title:"Install dbt-core and dbt-bigquery",               note:"pip install dbt-core dbt-bigquery — verify with: dbt --version"},
+      {id:"s7b", num:2, title:"Initialise a new dbt project",                    note:"dbt init my_dbt_project — creates the full folder structure. Explore each directory."},
+      {id:"s7c", num:3, title:"Configure profiles.yml to connect to BigQuery",   note:"~/.dbt/profiles.yml — add your BigQuery project ID and credentials JSON path"},
+      {id:"s7d", num:4, title:"Run dbt debug to verify connection",              note:"dbt debug — all checks should show green. Fix any red errors before proceeding."},
+      {id:"s7e", num:5, title:"Write your first model (stg_orders.sql)",        note:"SELECT *, CAST(order_date AS DATE) as order_date FROM {{ source('raw', 'orders') }}"},
+      {id:"s7f", num:6, title:"Run dbt run — verify the table is created",      note:"Check in BigQuery console — the table should appear in your dataset"},
+      {id:"s7g", num:7, title:"Add schema tests and run dbt test",              note:"In schema.yml: add unique and not_null to your primary key column → dbt test"},
+      {id:"s7h", num:8, title:"Generate and serve the dbt documentation site",  note:"dbt docs generate && dbt docs serve — show this to clients: 'Here is how I document my work'"},
+    ]},
+  { id:"s9", title:"Snowflake Trial", color:"#29B5E8", when:"Step 9 — Before March 2027",
+    steps:[
+      {id:"s9a", num:1, title:"Create a 30-day free trial account",              note:"signup.snowflake.com — job-spec gap: Snowflake is BigQuery's sibling, ~80% of your skills transfer"},
+      {id:"s9b", num:2, title:"Tour the core objects",                           note:"Warehouses (compute), databases/schemas (storage), worksheets (SQL editor) — note how compute and storage are separate"},
+      {id:"s9c", num:3, title:"Load the Superstore CSV into a table",            note:"Data → Load Data into Table — same dataset you already know from Project 1"},
+      {id:"s9d", num:4, title:"Re-run 5 queries from Learning SQL on it",        note:"Joins, GROUP BY, a window function — confirm standard SQL just works"},
+      {id:"s9e", num:5, title:"Try Time Travel on your table",                   note:"UPDATE a row, then SELECT * FROM t AT(OFFSET => -60*5) — Snowflake's signature feature"},
+      {id:"s9f", num:6, title:"Connect Power BI via the native connector",       note:"Get Data → Snowflake — add \"Snowflake\" to your CV and Upwork profile after this step"},
+    ]},
+];
+
+// ── FREELANCE LAUNCH ──────────────────────────────────────────────────────────
+const LAUNCH = [
+  { id:"l1", title:"Upwork Profile Setup", color:C.launch, when:"Month 9 — March 2027",
+    steps:[
+      {id:"l1a", num:1,  title:"Create Upwork account — use your real name",          note:"This is a professional identity — not a throwaway account"},
+      {id:"l1b", num:2,  title:"Upload a professional headshot",                      note:"Well-lit, plain background, slightly smiling — not a party photo or selfie"},
+      {id:"l1c", num:3,  title:"Write your headline (niche + tools)",                 note:"'Freelance Data Manager | Retail & E-Commerce Analytics | Power BI · SQL · Python'"},
+      {id:"l1d", num:4,  title:"Write your overview — open with their problem",       note:"First sentence names their pain. Second describes your solution. End with a CTA."},
+      {id:"l1e", num:5,  title:"Overview template",                                   note:"'If your sales data lives in Excel files and your reports take hours to update — I fix that. I build Power BI dashboards and data pipelines for retail and e-commerce brands. I spent X years managing sales analytics at a global game publisher, so I know retail data inside out. [CTA]'"},
+      {id:"l1f", num:6,  title:"Add all 5 portfolio projects",                        note:"Each project: title, tools, the business outcome — not just what you built"},
+      {id:"l1g", num:7,  title:"Add certifications as you earn them",                 note:"Google DA, PL-300, dbt — add each immediately. Each one increases profile strength."},
+      {id:"l1h", num:8,  title:"Set hourly rate: $45–50/hr to start",                note:"Raise by $10 after every 5 five-star reviews — make this a rule, not a feeling"},
+      {id:"l1i", num:9,  title:"Pass Upwork skill tests (Data Analysis, SQL, Excel)", note:"Free tests — add these badges for credibility. Better than nothing."},
+      {id:"l1j", num:10, title:"Send first 20 proposals in month 1",                  note:"Under 150 words each · Reference something specific from the job post · End with ONE question"},
+    ]},
+  { id:"l2", title:"LinkedIn Optimization", color:"#0A66C2", when:"Month 9 — March 2027",
+    steps:[
+      {id:"l2a", num:1, title:"Enable LinkedIn Creator Mode",                        note:"Profile → Resources → Creator mode — unlocks analytics, Follow button, newsletter"},
+      {id:"l2b", num:2, title:"Design a professional banner image",                  note:"Canva: dark background, your name, title, and 3 core skills. 1584×396px."},
+      {id:"l2c", num:3, title:"Rewrite your headline (niche positioning)",           note:"'Freelance Data Manager | Power BI Dashboards for Retail & E-commerce | Paris'"},
+      {id:"l2d", num:4, title:"Rewrite About section — their problem first",         note:"Para 1: name their pain (the Monday morning Excel problem). Para 2: your solution. Para 3: proof (Ubisoft). Para 4: CTA."},
+      {id:"l2e", num:5, title:"Add 3 items to Featured section",                    note:"Best portfolio project · Most engaged LinkedIn post · Link to Notion portfolio"},
+      {id:"l2f", num:6, title:"Request 3 LinkedIn recommendations from colleagues", note:"Former Ubisoft colleagues — even 2–3 sentences from each is meaningful social proof"},
+      {id:"l2g", num:7, title:"Post 3× per week for 90 days straight",              note:"Rotation: data tip · project story · lesson learned · mini case study. Consistency > virality."},
+      {id:"l2h", num:8, title:"Send 50 personalised connection requests in month 1", note:"Target: E-commerce Directors, Head of Sales Ops, Operations Managers at target companies"},
+      {id:"l2i", num:9, title:"Track: engagement per post, follower growth, DMsreceived",note:"Use Shield Analytics (free tier) — identify which content resonates and double down"},
+    ]},
+  { id:"l3", title:"Service Packages Setup", color:"#10B981", when:"Month 9 — March 2027",
+    steps:[
+      {id:"l3a", num:1, title:"Write Entry Offer: Data Health Check",              note:"$400–600 · Audit spreadsheets/DB, 10+ issues catalogued, prioritised fix report. 8–12 hrs."},
+      {id:"l3b", num:2, title:"Write Core Service: Dashboard Build",              note:"$1,200–3,500 · Full Power BI build, training session, 2 revision rounds. 25–40 hrs."},
+      {id:"l3c", num:3, title:"Write Premium: Monthly Data Retainer",             note:"$900–2,500/mo · Dashboard maintenance, 10 ad-hoc queries, monthly quality check. 15–25 hrs/mo."},
+      {id:"l3d", num:4, title:"Create 1-page PDF services menu (Canva)",          note:"Name, packages, what's included, contact details. Clean, dark, professional."},
+      {id:"l3e", num:5, title:"Set up Bonsai for contracts and invoices",         note:"bonsai.com — free tier handles 3 clients: contracts, invoices, time tracking"},
+      {id:"l3f", num:6, title:"Set up Wave for accounting",                       note:"waveapps.com — free accounting, tracks income/expenses, prepares for tax reports"},
+      {id:"l3g", num:7, title:"Set up Wise Business account",                     note:"wise.com/business — receive USD/GBP/EUR, far better rates than French bank for Upwork payments"},
+      {id:"l3h", num:8, title:"Target: first retainer client by Month 12",       note:"Pitch the retainer at the end of every successful project delivery — most happy clients say yes"},
+    ]},
+  { id:"l4", title:"Legal & Admin (France)", color:"#EF4444", when:"Month 9 — March 2027",
+    steps:[
+      {id:"l4a", num:1, title:"Register as auto-entrepreneur at URSSAF",          note:"autoentrepreneur.urssaf.fr — online form, takes 1–2 weeks to activate"},
+      {id:"l4b", num:2, title:"Receive and save your SIRET number",              note:"Issued after registration — required on every invoice you send"},
+      {id:"l4c", num:3, title:"Declare and pay cotisations sociales quarterly",  note:"~22% of revenue — declare at autoentrepreneur.urssaf.fr every quarter"},
+      {id:"l4d", num:4, title:"File US taxes annually using FEIE (Form 2555)",   note:"As a US citizen abroad, file by June 15. Use MyExpatTaxes (~$149) or Greenback Tax (CPA)."},
+      {id:"l4e", num:5, title:"Set aside 25–30% of all freelance income for taxes",note:"Separate savings account — never touch this. This covers cotisations + US taxes."},
+      {id:"l4f", num:6, title:"Create an invoice template with SIRET + TVA status",note:"Bonsai handles this automatically — enter your SIRET and it adds all required French fields"},
+      {id:"l4g", num:7, title:"Use Bonsai contract for every project above $500", note:"Scope, deliverables, payment terms, revision policy, IP ownership, confidentiality"},
+    ]},
+  { id:"l5", title:"Discovery Call Script", color:C.certs, when:"Ready when Upwork is live",
+    steps:[
+      {id:"l5a", num:1, title:"Opening (2 min): set the agenda",                  note:"'Thanks for the time. I have 6 questions about your data situation — takes about 25 minutes. Sound good?'"},
+      {id:"l5b", num:2, title:"Current state (5 min): how do they work with data now?",note:"'Walk me through how you currently track your [revenue / customers / inventory].' Then: listen."},
+      {id:"l5c", num:3, title:"Pain point (5 min): what is not working?",         note:"'What decisions do you struggle to make because you do not have the right data?'"},
+      {id:"l5d", num:4, title:"Desired state (5 min): what would perfect look like?",note:"'If this was solved perfectly, what would be different 3 months from now?'"},
+      {id:"l5e", num:5, title:"Scope fit (3 min): mentally map to your packages",note:"Is this a Health Check, a Dashboard Build, or a Retainer? What would you recommend?"},
+      {id:"l5f", num:6, title:"Budget and timeline (3 min): qualify the lead",   note:"'Do you have a rough budget in mind? When would you need this completed by?'"},
+      {id:"l5g", num:7, title:"Next steps (2 min): always end with a clear action",note:"'I will send a scope proposal by [specific date]. If it looks right, we can start [specific date].'"},
+    ]},
+];
+
+// ── MOMENTUM DATA ─────────────────────────────────────────────────────────────
+const MOTIVATION = [
+  {
+    id:"m-dip", phase:"Weeks 4–10", icon:"⚠️", color:"#F97316",
+    title:"The Dip is real — and it peaks around week 8",
+    body:"SQL is genuinely hard at first. There's no visible output yet. You'll open a window function chapter and feel like you understand nothing. This phase is not a sign you're doing it wrong — it's a sign that real learning is happening. The discomfort is the point. Every data professional who became good at this felt exactly what you're feeling right now. The only way out is through.",
+    action:"When you hit the wall: open the Tracker, count your total study hours, and remember that every hour compounds. Then open one LeetCode Easy problem and solve it. Just one."
+  },
+  {
+    id:"m-stack", phase:"Daily habit", icon:"🔗", color:C.books,
+    title:"Stack study onto your existing morning routine",
+    body:"You already preach 8:00–10:00 every morning. That discipline is a superpower. Add a 30-minute study block immediately after preaching, before switching to work context — 10:00–10:30. Your brain is already in focused mode. You're already out of bed. The hardest part (starting) is done. Thirty minutes daily compounds to 182 hours over 12 months — that's more than a full month of full-time work.",
+    action:"Decide right now: 10:00–10:30 is study time. Put it in your calendar as a recurring block. Treat it as non-negotiable as the 8am preaching start time."
+  },
+  {
+    id:"m-public", phase:"Before you start", icon:"📢", color:"#8B5CF6",
+    title:"Announce one commitment publicly before you hit it",
+    body:"Public commitment is one of the most evidence-backed accountability mechanisms that exists. Post on LinkedIn: 'I'm working toward my PL-300 certification by February 2027.' Now 200+ people know. The social cost of failing rises. This is not about pressure — it's about alignment. Your public identity starts to match your private goal, and your behaviour naturally follows.",
+    action:"Write one LinkedIn post this week about something you're studying. It doesn't need to be polished. It just needs to be public. Tag it #PowerBI or #SQL."
+  },
+  {
+    id:"m-min", phase:"Low-energy days", icon:"🌙", color:C.muted,
+    title:"The minimum viable session is 20 minutes — and it counts",
+    body:"Motivation is not reliable. It comes and goes. Discipline is what you build during the weeks motivation is absent. On tired days, on long work days, on the days after a hard week of field service: lower the bar to 20 minutes. Read one Kimball chapter. Watch one Guy in a Cube video. Solve one SQL problem. That session counts. What breaks progress is not occasional low-energy days — it's skipping entirely and feeling like you've failed.",
+    action:"Rule: never miss two consecutive study sessions. Miss one — fine, life happens. Miss two — you're at risk of losing the habit. One session, even 20 minutes, resets the streak."
+  },
+  {
+    id:"m-why", phase:"Every Monday", icon:"🧭", color:C.tracker,
+    title:"Write your 'why' down and read it every Monday morning",
+    body:"The reason you're doing this — financial independence, flexibility, building something that's yours, proving to yourself you can do it — will feel abstract on hard days. Make it concrete. Write it down. One paragraph, handwritten if possible. 'I'm doing this because...' Keep it somewhere you see it. When motivation drops (and it will), this is the anchor. The goal isn't to feel motivated — it's to remember why you chose this when you weren't.",
+    action:"Write your 'why' right now, before this screen goes dark. Be honest. Be specific. Not 'for financial freedom' — why does that matter to you, specifically? What does it look like in your life in 2028?"
+  },
+  {
+    id:"m-lag", phase:"Weeks 1–12", icon:"📈", color:"#00C9A7",
+    title:"Visible progress always lags behind real progress",
+    body:"For the first 8–12 weeks, you will build mental models that aren't yet testable. You'll practise SQL and not feel like you're getting better. You'll read Pandas documentation and feel like it's not sticking. This is normal. Skill acquisition has a lag between input (study) and output (competence). The output is coming. Trust the hours. The Tracker's total hours counter is measuring something real even when the progress feels invisible.",
+    action:"Write in a notebook once per week: 'One thing I could not do last month that I can do now.' This forces you to look backward, not just forward. Growth is always clearer in hindsight."
+  },
+  {
+    id:"m-env", phase:"Before July 1", icon:"🖥️", color:C.setup,
+    title:"Design your environment before motivation fails you",
+    body:"Environment beats willpower every time. If your study tools require 10 minutes of setup to start, you will avoid them on low-energy days. Set up a dedicated study folder on your desktop. Open Jupyter Lab, Colab, and LeetCode as pinned browser tabs. Keep the Kimball book on your desk, not on a shelf. Keep a notebook open next to your keyboard. Remove friction from the start of every session and you remove the biggest excuse for not starting.",
+    action:"Before July 1: set up all 9 tools, organise your study folder, pin your 5 most-used tabs. The setup phase is not procrastination — it is infrastructure."
+  },
+  {
+    id:"m-plateau", phase:"Any phase", icon:"🏔️", color:"#F59E0B",
+    title:"Plateaus are not failure — they're consolidation",
+    body:"Learning is not linear. You will have weeks where everything clicks, and weeks where you feel like you're going backwards. Plateaus are periods when your brain is consolidating information from previous intense learning. They are not a sign to change your approach. They are a sign to keep going. The breakthrough after a plateau is always disproportionately large compared to how flat the plateau felt.",
+    action:"If you feel stuck for more than 2 weeks: review your notes from the previous month. Build something small with what you know. Teach a concept to someone (or write it as a LinkedIn post). Teaching reveals gaps, and filling gaps breaks plateaus."
+  },
+];
+
+const REWARDS = [
+  {id:"rw1",  icon:"☕", tier:"Week",      title:"Complete your first SQL week",           when:"After Week 2",      reward:"Best coffee in Paris — Café de Flore or Angelina on Rue de Rivoli",      value:"~€8"},
+  {id:"rw2",  icon:"📖", tier:"Week",      title:"Finish Learning SQL book",               when:"End of Week 6",     reward:"New book of your choice — fiction, art, or a subject you love",           value:"~€20"},
+  {id:"rw3",  icon:"🍱", tier:"Week",      title:"First Jupyter notebook that runs clean", when:"Week 16–18",        reward:"Nice solo lunch somewhere you've wanted to try",                          value:"~€25"},
+  {id:"rw4",  icon:"🎨", tier:"Phase",     title:"Phase 1 complete (all 4 skills done)",   when:"End of Month 5",    reward:"An afternoon at a Paris museum you love — Musée d'Orsay, Palais Royal, Pompidou", value:"Free–€15"},
+  {id:"rw5",  icon:"🏅", tier:"Cert",      title:"Google Data Analytics badge earned",     when:"November 2026",      reward:"A proper dinner out — restaurant you've been saving for",                  value:"~€60"},
+  {id:"rw6",  icon:"🌆", tier:"Phase",     title:"Phase 2 complete (all 4 BI tools done)", when:"February 2027",    reward:"A full day off with no studying, no work, no guilt — complete rest",        value:"Priceless"},
+  {id:"rw7",  icon:"💼", tier:"Cert",      title:"PL-300 certification passed",            when:"February 2027",     reward:"Something you've been wanting but not buying — gear, experience, or course", value:"€100–150"},
+  {id:"rw8",  icon:"🛠", tier:"Cert",      title:"dbt Analytics Engineering cert",         when:"March 2027",        reward:"A weekend trip from Paris — Bruges, Ghent, Amsterdam, or Lyon",            value:"€150–250"},
+  {id:"rw9",  icon:"🗂", tier:"Portfolio", title:"All 5 portfolio projects live on GitHub", when:"April 2027",       reward:"New professional item that signals your new career — keyboard, headphones, desk setup", value:"€100–200"},
+  {id:"rw10", icon:"🎉", tier:"Launch",    title:"First paid Upwork contract",             when:"April–May 2027",  reward:"The best meal you've had in years — take yourself or someone you love",    value:"€80–120"},
+  {id:"rw11", icon:"⭐", tier:"Launch",    title:"First 5-star Upwork review",             when:"May 2027",          reward:"A night out with friends — celebrate publicly, you earned it",              value:"€50–80"},
+  {id:"rw12", icon:"🔁", tier:"Launch",    title:"First monthly retainer client signed",   when:"June–July 2027",     reward:"A real trip — somewhere you've wanted to go. Weekend minimum.",            value:"€300–500"},
+  {id:"rw13", icon:"💶", tier:"Revenue",   title:"First month with €1,000+ freelance income",when:"~Month 12",      reward:"Reinvest €200 into your business (premium Upwork, new tool, course) — the rest is yours", value:"€800+"},
+  {id:"rw14", icon:"🚀", tier:"Revenue",   title:"€2,000/month sustained for 2 months",   when:"~Month 15",         reward:"Define this one yourself. Make it big enough to matter. Write it down now.", value:"You decide"},
+];
+
+const TIER_COLORS = {Week:"#00C9A7", Phase:"#3B82F6", Cert:"#F59E0B", Portfolio:"#EC4899", Launch:"#8B5CF6", Revenue:"#F97316"};
+
+const RATES = {
+  stages:[
+    {label:"Launch (Month 9)",    rate:"€40–50/hr",  monthly:"€400–1,200",   pct:25,  note:"First projects, building reviews — social proof is the only goal right now"},
+    {label:"After 5 reviews",     rate:"€60–70/hr",  monthly:"€1,200–2,800", pct:42,  note:"Raise immediately after the 5th five-star. Non-negotiable."},
+    {label:"After 10 reviews",    rate:"€80–100/hr", monthly:"€2,400–4,500", pct:58,  note:"You now have a track record. The rate is justified. Own it."},
+    {label:"Niche specialist (Yr 2)",rate:"€100–130/hr",monthly:"€4,000–7,500",pct:78,note:"Fewer clients, higher rates. Retainers dominate. Power BI + dbt combination is rare."},
+    {label:"Established (Yr 3+)", rate:"€130–180/hr",monthly:"€6,000–12,000",pct:100, note:"Inbound only. Selective. Retainer-first business model."},
+  ],
+  retainerMath:[
+    {label:"1 retainer at €900/mo",  passive:"€900",  project:"€1,500–2,500",  total:"€2,400–3,400"},
+    {label:"2 retainers at €1,500/mo",passive:"€3,000",project:"€1,000–2,000", total:"€4,000–5,000"},
+    {label:"3 retainers at €2,000/mo",passive:"€6,000",project:"€0–1,500",     total:"€6,000–7,500"},
+  ],
+  reality:[
+    {month:"Months 1–8",   income:"€0",           note:"Learning phase — no freelance income expected or attempted"},
+    {month:"Month 9–10",   income:"€0–500",        note:"First proposals, first conversations — results are slow at the start"},
+    {month:"Month 11",     income:"€300–1,000",    note:"First paid work — mostly small projects and test tasks"},
+    {month:"Month 12",     income:"€800–2,000",    note:"Momentum building — reviews accumulating, first retainer possible"},
+    {month:"Month 15",     income:"€1,500–3,500",  hi:true, note:"Target achieved — 2 retainers + project work"},
+    {month:"Year 2 avg",   income:"€3,500–6,000",  hi:true, note:"Selective, niche-positioned, rate increases every quarter"},
+    {month:"Year 3 avg",   income:"€6,000–10,000", hi:true, note:"Inbound-driven, retainer-first, full independence"},
+  ],
+  taxNote:"As an auto-entrepreneur in France: pay ~22% in cotisations sociales quarterly. As a US citizen abroad: file annually using FEIE (Form 2555) — income under ~$126K excluded from US tax. Net take-home after French social charges at €3,000/mo gross: ~€2,340. Always consult a CPA for your specific situation.",
+};
+
+
+const G_MONTHS = ["Jul","Aug","Sep","Oct","Nov","Dec","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct"];
+const G_YEAR   = ["──── 2026 ────────────────────────────────────","──── 2027 ───────────────────────"];
+const G_CW = 38; // px per month column
+const G_LW = 120; // label column width
+
+// Month 0 = Jul 2026. Each track: start/dur in months.
+const G_ROWS = [
+  { section:"Phase 1 — Core Skills", color:"#00C9A7", tracks:[
+    { name:"SQL mastery",         dates:"Jul – Aug 2026",  start:0,  dur:2,  type:"skill" },
+    { name:"Data modelling",      dates:"Aug – Sep 2026",  start:1,  dur:2,  type:"skill" },
+    { name:"Excel & Sheets",      dates:"Sep – Oct 2026",  start:2,  dur:2,  type:"skill" },
+    { name:"Python · Pandas",     dates:"Oct – Dec 2026",  start:3,  dur:3,  type:"skill" },
+  ]},
+  { section:"Phase 2 — BI & Tooling", color:"#38bdf8", tracks:[
+    { name:"Power BI · DAX",      dates:"Oct 2026 – Feb 2027", start:3, dur:4, type:"skill" },
+    { name:"Looker Studio",       dates:"Dec 2026 – Jan 2027",  start:5,  dur:2,  type:"skill" },
+    { name:"ETL & dbt",           dates:"Nov 2026 – Feb 2027", start:4, dur:4, type:"skill" },
+    { name:"BigQuery",            dates:"Jan – Feb 2027", start:6, dur:2, type:"skill" },
+    { name:"R · tidyverse",       dates:"Jan 2027",  start:6, dur:1, type:"skill" },
+    { name:"Snowflake",           dates:"Feb 2027",  start:7, dur:1, type:"skill" },
+  ]},
+  { section:"Phase 3 — Certifications", color:"#F59E0B", tracks:[
+    { name:"Google DA cert",      dates:"Sep – Nov 2026",  start:2,  dur:3,  type:"cert", exam:"Nov" },
+    { name:"PL-300 prep + exam",  dates:"Dec 2026 – Feb 2027", start:5, dur:3, type:"cert", exam:"Feb" },
+    { name:"dbt certification",   dates:"Feb – Mar 2027",  start:7,  dur:2,  type:"cert", exam:"Mar" },
+  ]},
+  { section:"Phase 4 — Portfolio Projects", color:"#a78bfa", tracks:[
+    { name:"P1 · Retail dashboard",      dates:"Nov – Dec 2026",   start:4, dur:2, type:"project" },
+    { name:"P2 · Data quality audit",    dates:"Dec 2026 – Jan 2027",   start:5, dur:2, type:"project" },
+    { name:"P3 · ETL pipeline",          dates:"Jan – Mar 2027", start:6, dur:3, type:"project" },
+    { name:"P4 · Customer segmentation", dates:"Feb – Mar 2027",   start:7, dur:2, type:"project" },
+    { name:"P5 · Client engagement",     dates:"Mar – Apr 2027",   start:8, dur:2, type:"project" },
+  ]},
+  { section:"Phase 5 — Go Freelance", color:"#f472b6", tracks:[
+    { name:"Positioning + profiles", dates:"Mar 2027",            start:8,   dur:0.5, type:"skill" },
+    { name:"Upwork — active",        dates:"Mar – Oct 2027",      start:8.5, dur:7.5, type:"skill" },
+    { name:"LinkedIn content 3×/wk", dates:"Mar – Oct 2027",      start:8.5, dur:7.5, type:"skill" },
+  ]},
+];
+
+const G_MILESTONES = [
+  { month:0,    label:"Start",           date:"Jul 26", color:"#00C9A7", bc:"#00C9A7" },
+  { month:2,    label:"Google cert →",   date:"Sep 26", color:"#F59E0B", bc:"#F59E0B" },
+  { month:5,    label:"PL-300 prep →",   date:"Dec 26", color:"#F59E0B", bc:"#F59E0B" },
+  { month:8,    label:"Upwork live",      date:"Mar 27", color:"#f472b6", bc:"#f472b6" },
+  { month:11,   label:"1st retainer",    date:"Jun 27", color:"#a78bfa", bc:"#a78bfa" },
+  { month:14,   label:"€2K/mo",          date:"Sep 27", color:"#f472b6", bc:"#f472b6" },
+];
+
+const START = new Date("2026-07-01");
+const DAYS  = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+
+function getWeekNum() {
+  const diff = new Date() - START;
+  if (diff < 0) return 0;
+  return Math.ceil(diff / (7*24*60*60*1000));
+}
+
+function getWeekDateRange(w) {
+  const s = new Date(START.getTime() + (w-1)*7*24*60*60*1000);
+  const e = new Date(s.getTime() + 6*24*60*60*1000);
+  const fmt = d => d.toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+  return `${fmt(s)} – ${fmt(e)}`;
+}
+
+function getWeekPlan(w) {
+  if (w <= 0) return {phase:"Pre-start",focus:"Tool setup",hrs:3,color:C.setup,
+    tasks:["Complete all 9 tool setup guides","Create GitHub profile and first repository","Install Python and verify the environment works"]};
+  if (w <= 2) return {phase:"Phase 1",focus:"Advanced SQL — core querying",hrs:7,color:C.books,
+    tasks:["Mode Analytics SQL Tutorial sections 1–3","Practice all JOIN types on the Chinook database","10 LeetCode SQL Easy problems"]};
+  if (w <= 4) return {phase:"Phase 1",focus:"Advanced SQL — aggregations & window functions",hrs:7,color:C.books,
+    tasks:["Complete LeetCode SQL Medium problems (window function focus)","Write 7-day rolling average using SUM OVER","Practice GROUP BY + HAVING in combination"]};
+  if (w <= 6) return {phase:"Phase 1",focus:"Advanced SQL — CTEs, EXPLAIN, performance",hrs:7,color:C.books,
+    tasks:["Rewrite 5 nested subqueries as CTEs — compare readability","Run EXPLAIN ANALYZE on 3 slow queries and fix them","Write a stored procedure for a monthly cohort summary"]};
+  if (w <= 8) return {phase:"Phase 1",focus:"Data modelling — ER diagrams & normalisation",hrs:5,color:C.books,
+    tasks:["Draw an ER diagram for a hospital system from scratch","Normalise a flat CSV e-commerce export to 3NF","Read Kimball Chapter 1 slowly — draw every diagram by hand"]};
+  if (w <= 10) return {phase:"Phase 1",focus:"Data modelling — star schema & SCDs + BPMN basics",hrs:5,color:C.books,
+    tasks:["Build retail star schema in dbdiagram.io (read Kimball Ch 2)","Implement SCD Type 2 for a product dimension in PostgreSQL","BPMN: learn the 5 core symbols and map one Ubisoft process in diagrams.net"]};
+  if (w <= 12) return {phase:"Phase 1",focus:"Excel — dynamic arrays & Power Query",hrs:4,color:C.books,
+    tasks:["Replace all VLOOKUPs in a practice file with XLOOKUP","Build a self-refreshing report using Power Query + folder of CSVs","Build a slicer-driven pivot dashboard"]};
+  if (w <= 14) return {phase:"Phase 1",focus:"Excel — VBA & Google Apps Script",hrs:4,color:C.books,
+    tasks:["Write VBA macro to clean and format a messy CSV with one click","Build a Google Apps Script that emails a weekly Sheets summary","Recreate the same dashboard in Google Sheets using QUERY function"]};
+  if (w <= 16) return {phase:"Phase 1",focus:"Python — Pandas fundamentals",hrs:6,color:C.books,
+    tasks:["Complete Kaggle Python + Pandas courses in full","Load and fully describe the Superstore dataset using Pandas","Practice every merge type: inner, left, right, outer"]};
+  if (w <= 18) return {phase:"Phase 1",focus:"Python — data cleaning pipelines",hrs:6,color:C.books,
+    tasks:["Build reusable cleaning function (nulls, type conversion, duplicates)","Process a genuinely messy Kaggle dataset end-to-end","Write a data quality report script that outputs a summary CSV"]};
+  if (w <= 20) return {phase:"Phase 1+3",focus:"Python automation · Google cert begins",hrs:7,color:"#6366f1",
+    tasks:["Write a script combining all .xlsx files in a folder","Start Google DA Certificate — complete Courses 1 and 2","Automate an email report using smtplib + Pandas HTML tables"]};
+  if (w <= 22) return {phase:"Phase 1+3",focus:"Python reporting · Google cert Courses 3–5",hrs:7,color:"#6366f1",
+    tasks:["Build a Jupyter notebook case study: load → clean → analyse → export","Complete Google DA Courses 3, 4, 5 (prepare, clean, analyse)","Write a formatted Excel report using openpyxl with headers and colours"]};
+  if (w <= 24) return {phase:"Phase 2+3",focus:"Power BI — Power Query & data model",hrs:8,color:C.certs,
+    tasks:["Connect to 3 source types: Excel, CSV, SQL database","Build a star schema data model in Power BI from scratch","Write 10 DAX measures: SUM, CALCULATE, DIVIDE, IF, RELATED"]};
+  if (w <= 26) return {phase:"Phase 2+3",focus:"Power BI — DAX time intelligence + Google cert capstone",hrs:8,color:C.certs,
+    tasks:["Write YTD, MoM%, YoY% measures using time intelligence functions","Implement DATESINPERIOD for dynamic last-30-days comparison","Complete Google DA Certificate capstone project — spend 20+ hrs"]};
+  if (w <= 28) return {phase:"Phase 2+3",focus:"Power BI — report design, RLS, deployment",hrs:8,color:C.certs,
+    tasks:["Build 4-page retail dashboard with drill-through pages","Implement Row-Level Security with 3 roles — test each role","Publish to Power BI Service with scheduled daily refresh"]};
+  if (w <= 30) return {phase:"Phase 2+4",focus:"Looker Studio + Portfolio Project 1 begins",hrs:7,color:C.projects,
+    tasks:["Build a blended data source Looker Studio dashboard","Start Portfolio Project 1: Retail Sales Dashboard (Python cleaning)","Begin PL-300 study: Microsoft Learn path, Domain 1"]};
+  if (w <= 32) return {phase:"Phase 2+4",focus:"ETL pipelines + Portfolio Project 2 begins",hrs:7,color:C.projects,
+    tasks:["Build Python ETL pipeline with REST API, error handling, logging","Complete Portfolio Project 1 — publish to GitHub + LinkedIn","Start Portfolio Project 2: Data Quality Audit"]};
+  if (w <= 34) return {phase:"Phase 2+3",focus:"dbt fundamentals + PL-300 study Domains 2–3",hrs:8,color:C.certs,
+    tasks:["Complete dbt Fundamentals course (5 lessons at courses.getdbt.com)","Build a dbt project on BigQuery with staging + mart layers","PL-300: Microsoft Learn Domains 2 and 3"]};
+  if (w <= 36) return {phase:"Phase 2+3+4",focus:"BigQuery + Snowflake + Portfolio P3 + PL-300 final prep",hrs:8,color:C.certs,
+    tasks:["Load 1M+ row dataset to partitioned BigQuery table — verify partition pruning","Open Snowflake trial — load Superstore, re-run your BigQuery queries","Score 85%+ on a full MeasureUp PL-300 practice exam"]};
+  if (w <= 38) return {phase:"Phase 3+4",focus:"PL-300 exam + dbt cert + Portfolio P4 + R block",hrs:9,color:C.certs,
+    tasks:["TAKE THE PL-300 EXAM — you have been preparing for 6 weeks","Complete dbt Analytics Engineering certification exam (free)","Start R block: dplyr + ggplot2, replicating Pandas work — and Portfolio P4"]};
+  if (w <= 40) return {phase:"Phase 5",focus:"Positioning + Upwork + LinkedIn launch",hrs:8,color:C.launch,
+    tasks:["Write your 15-word positioning statement and lock it in","Complete Upwork profile to 100% and submit first 5 proposals","Post first piece of LinkedIn content + send 10 connection requests"]};
+  if (w <= 48) return {phase:"Phase 5",focus:"Active proposals + LinkedIn content + Portfolio P5",hrs:10,color:C.launch,
+    tasks:["Send 5 Upwork proposals this week (specific job posts, under 150 words each)","Post 3× on LinkedIn this week (tip, project story, lesson)","Find and contact your Project 5 client — start the engagement"]};
+  return {phase:"Phase 5",focus:"Scale: retainer conversion + rate increases",hrs:12,color:C.launch,
+    tasks:["Pitch retainer to every client at project delivery","Raise your hourly rate after next 5-star review","Post 3× on LinkedIn — track which content generates DMs"]};
+}
+
+
+
+// ── STATE ─────────────────────────────────────────────────────────────────────
+const S = {
+  nav:'gantt',
+  bookTab:0, bookView:0,  // bookView: 0=chapters,1=schedule
+  certTab:0, projTab:0, setupTab:0, launchTab:0,
+  moTab:0, openMotiv:null, // moTab: 0=motivation,1=rewards,2=rates
+  ck: JSON.parse(localStorage.getItem('dm-html-v2')||'{}'),
+  wkd: JSON.parse(localStorage.getItem('dm-wk-v2')||'{}'),
+};
+const BOOK_VIEWS = ['chapters','schedule'];
+const MO_TABS    = ['motivation','rewards','rates'];
+
+function saveCk(){ localStorage.setItem('dm-html-v2', JSON.stringify(S.ck)); }
+function saveWk(){ localStorage.setItem('dm-wk-v2',  JSON.stringify(S.wkd)); }
+function toggle(id){ S.ck[id]=!S.ck[id]; if(!S.ck[id]) delete S.ck[id]; saveCk(); render(); }
+function setDayHrs(dayIdx, h){
+  const k='w'+getWeekNum();
+  if(!S.wkd[k]) S.wkd[k]={hrs:[0,0,0,0,0,0,0]};
+  S.wkd[k].hrs[dayIdx]=h; saveWk(); render();
+}
+function addDayHrs(dayIdx, delta){
+  const k='w'+getWeekNum();
+  if(!S.wkd[k]) S.wkd[k]={hrs:[0,0,0,0,0,0,0]};
+  const v=Math.min(12,Math.max(0,Math.round(((S.wkd[k].hrs[dayIdx]||0)+delta)*2)/2));
+  S.wkd[k].hrs[dayIdx]=v; saveWk(); render();
+}
+
+// ── PROGRESS ──────────────────────────────────────────────────────────────────
+function bookProg(b){
+  const r=b.chapters.filter(c=>c.tier!=='skip');
+  const d=r.filter(c=>S.ck[c.id]).length;
+  return {done:d,total:r.length,pct:r.length?Math.round(d/r.length*100):0};
+}
+function lProg(items){
+  const d=items.filter(i=>S.ck[i.id]).length;
+  return {done:d,total:items.length,pct:items.length?Math.round(d/items.length*100):0};
+}
+function totalPct(){
+  const all=[
+    ...BOOKS.flatMap(b=>b.chapters.filter(c=>c.tier!=='skip')),
+    ...CERTS.flatMap(c=>c.modules),
+    ...PROJECTS.flatMap(p=>p.steps),
+    ...SETUP.flatMap(s=>s.steps),
+    ...LAUNCH.flatMap(l=>l.steps),
+  ];
+  return all.length?Math.round(all.filter(i=>S.ck[i.id]).length/all.length*100):0;
+}
+
+// ── HTML HELPERS ───────────────────────────────────────────────────────────────
+function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function barH(pct,color,h){
+  h=h||4;
+  return '<div style="height:'+h+'px;background:#1a1a2e;border-radius:'+h+'px;overflow:hidden"><div style="height:100%;width:'+pct+'%;background:'+color+';border-radius:'+h+'px;transition:width .35s;box-shadow:'+(pct>0?'0 0 5px '+color+'44':'none')+'"></div></div>';
+}
+function shead(title,sub,pct,color){
+  return '<div class="shead"><div class="shead-row"><div><div class="shead-title" style="color:'+color+'">'+esc(title)+'</div><div class="shead-sub">'+esc(sub)+'</div></div><div class="shead-pct" style="color:'+color+'">'+pct+'%</div></div>'+barH(pct,color,5)+'</div>';
+}
+const TIER_C={core:'#00C9A7',read:'#3B82F6',skim:'#F59E0B',skip:'#555570'};
+const TIER_L={core:'Core',read:'Read',skim:'Skim',skip:'Skip'};
+
+function ckRow(id,num,title,note,tier,color,showSkip){
+  const isSkip=tier==='skip';
+  if(isSkip&&!showSkip) return '';
+  const tc=tier?(TIER_C[tier]||color):color;
+  const done=!!S.ck[id];
+  const numLbl=typeof num==='number'?'Ch '+num:String(num||'');
+  return '<div class="ck'+(isSkip?' skip':'')+(done?' done':'')+'"'+(isSkip?'':' data-toggle="'+id+'"')+' style="'+(done?'background:'+tc+'0d;border-color:'+tc+'44':'')+'">'
+    +'<div class="ck-box" style="border-color:'+(done?tc:'var(--brd2)')+';background:'+(done?tc:'transparent')+'"><div class="ck-tick">&#10003;</div></div>'
+    +'<div style="flex:1;min-width:0">'
+    +'<div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap">'
+    +(num!==undefined?'<span class="ck-num" style="color:'+tc+';border-color:'+tc+'44;background:'+tc+'18">'+esc(numLbl)+'</span>':'')
+    +'<span class="ck-title">'+esc(title)+'</span></div>'
+    +(note?'<div class="ck-note">'+esc(note)+'</div>':'')
+    +'</div>'
+    +(tier&&tier!=='skip'?'<div class="ck-tier" style="color:'+tc+'">'+(TIER_L[tier]||'').toUpperCase()+'</div>':'')
+    +'</div>';
+}
+
+// Subtabs: all use integer index in onclick, zero string-arg issues
+function subtabs(items,activeIdx,fn){
+  return '<div class="subtabs">'+items.map((t,i)=>
+    '<button class="stab'+(i===activeIdx?' on':'')+'" style="'+(i===activeIdx?'border-bottom-color:'+t.color+';color:'+t.color:'')+'" onclick="'+fn+'('+i+')">'+
+    esc(t.label)+'<div style="font-size:8px;margin-top:1px;color:'+(i===activeIdx?t.color+'bb':'#2a2a3e')+'">'+esc(t.prog||'')+'</div></button>'
+  ).join('')+'</div>';
+}
+
+// ── BOOKS VIEW ─────────────────────────────────────────────────────────────────
+function renderBooks(){
+  const bk=BOOKS[S.bookTab];
+  const prog=bookProg(bk);
+  const tabs=BOOKS.map((b,i)=>{const p=bookProg(b);return{label:b.title.split(' ').slice(0,2).join(' '),color:b.color,prog:p.done+'/'+p.total}});
+  const viewLabel=BOOK_VIEWS[S.bookView];
+
+  let body='';
+  if(viewLabel==='chapters'){
+    const legend='<div style="display:flex;flex-wrap:wrap;gap:6px 12px;margin-bottom:10px">'+Object.entries(TIER_C).map(([k,c])=>
+      '<div style="display:flex;align-items:center;gap:4px"><div style="width:7px;height:7px;border-radius:2px;background:'+c+'"></div><span style="font-size:8px;color:var(--mt)">'+TIER_L[k]+'</span></div>').join('')+'</div>';
+    body=legend+bk.chapters.map(ch=>ckRow(ch.id,ch.num,ch.title,ch.note,ch.tier,bk.color,true)).join('');
+  } else {
+    body=bk.schedule.map(s=>
+      '<div class="sched-row" style="border-left-color:'+bk.color+'"><div style="font-size:10px;font-weight:700;color:'+bk.color+';font-family:monospace">'+esc(s.w)+'</div>'+
+      '<div><div style="font-size:13px;font-family:Georgia,serif;color:var(--br);margin-bottom:2px">'+esc(s.ch)+'</div><div style="font-size:11px;color:var(--mt)">'+esc(s.note)+'</div></div></div>'
+    ).join('');
+    body+='<div class="rule-box" style="background:'+bk.color+'0c;border-color:'+bk.color+'30;margin-top:10px"><strong style="color:'+bk.color+'">Rule: </strong>'+esc(bk.rule)+'</div>';
+  }
+
+  const viewTabs='<div class="vtog">'
+    +'<button class="vbtn'+(S.bookView===0?' on':'')+'" style="'+(S.bookView===0?'border-color:'+bk.color+'55;background:'+bk.color+'14;color:'+bk.color:'')+'" onclick="setBookView(0)">Chapters</button>'
+    +'<button class="vbtn'+(S.bookView===1?' on':'')+'" style="'+(S.bookView===1?'border-color:'+bk.color+'55;background:'+bk.color+'14;color:'+bk.color:'')+'" onclick="setBookView(1)">Schedule</button>'
+    +'</div>';
+
+  return subtabs(tabs,S.bookTab,'setBookTab')+shead(bk.title,bk.author+' · Start '+bk.start,prog.pct,bk.color)+viewTabs+'<div style="padding:10px 16px 80px">'+body+'</div>';
+}
+
+// ── CERTS VIEW ─────────────────────────────────────────────────────────────────
+function renderCerts(){
+  const cert=CERTS[S.certTab];
+  const prog=lProg(cert.modules);
+  const short=['Google DA','PL-300','dbt Cert','AWS CCP'];
+  const tabs=CERTS.map((c,i)=>{const p=lProg(c.modules);return{label:short[i],color:c.color,prog:p.done+'/'+p.total}});
+  const rows=cert.modules.map((m,i)=>ckRow(m.id,i+1,m.title,m.note,null,cert.color,false)).join('');
+  return subtabs(tabs,S.certTab,'setCertTab')
+    +shead(cert.title,cert.provider+' \xb7 '+cert.cost+' \xb7 Start '+cert.start,prog.pct,cert.color)
+    +'<div style="padding:6px 16px;background:'+cert.color+'0c;border-bottom:1px solid '+cert.color+'22;font-size:10px;color:'+cert.color+';line-height:1.65"><strong>Key insight: </strong>'+esc(cert.tip)+'</div>'
+    +'<div style="padding:10px 16px 80px">'+rows+'</div>';
+}
+
+// ── PROJECTS VIEW ──────────────────────────────────────────────────────────────
+function renderProjects(){
+  const proj=PROJECTS[S.projTab];
+  const prog=lProg(proj.steps);
+  const tabs=PROJECTS.map((p,i)=>{const pr=lProg(p.steps);return{label:'P'+(i+1),color:p.color,prog:pr.done+'/'+pr.total}});
+  const rows=proj.steps.map((s,i)=>ckRow(s.id,i+1,s.title,s.note,null,proj.color,false)).join('');
+  return subtabs(tabs,S.projTab,'setProjTab')
+    +shead(proj.title,proj.tech+' \xb7 '+proj.hrs,prog.pct,proj.color)
+    +'<div style="padding:6px 16px 10px;border-bottom:1px solid var(--brd);font-size:10px;color:var(--mt)"><strong style="color:'+proj.color+'">Why: </strong>'+esc(proj.why)+'<br><strong style="color:'+proj.color+'">Dataset: </strong>'+esc(proj.dataset)+'</div>'
+    +'<div style="padding:10px 16px 80px">'+rows+'</div>';
+}
+
+// ── SETUP VIEW ─────────────────────────────────────────────────────────────────
+function renderSetup(){
+  const tool=SETUP[S.setupTab];
+  const prog=lProg(tool.steps);
+  const tabs=SETUP.map((s,i)=>{const p=lProg(s.steps);return{label:s.title.split(' ')[0],color:s.color,prog:p.done+'/'+p.total}});
+  const rows=tool.steps.map((s,i)=>ckRow(s.id,i+1,s.title,s.note,null,tool.color,false)).join('');
+  return subtabs(tabs,S.setupTab,'setSetupTab')+shead(tool.title,'When: '+tool.when,prog.pct,tool.color)+'<div style="padding:10px 16px 80px">'+rows+'</div>';
+}
+
+// ── LAUNCH VIEW ────────────────────────────────────────────────────────────────
+function renderLaunch(){
+  const item=LAUNCH[S.launchTab];
+  const prog=lProg(item.steps);
+  const labels=['Upwork','LinkedIn','Services','Legal','Call Script'];
+  const tabs=LAUNCH.map((l,i)=>{const p=lProg(l.steps);return{label:labels[i],color:l.color,prog:p.done+'/'+p.total}});
+  const rows=item.steps.map((s,i)=>ckRow(s.id,i+1,s.title,s.note,null,item.color,false)).join('');
+  return subtabs(tabs,S.launchTab,'setLaunchTab')+shead(item.title,'When: '+item.when,prog.pct,item.color)+'<div style="padding:10px 16px 80px">'+rows+'</div>';
+}
+
+// ── TRACKER VIEW ───────────────────────────────────────────────────────────────
+function renderTracker(){
+  const week=getWeekNum();
+  const plan=getWeekPlan(week);
+  const wk=S.wkd['w'+week]||{hrs:[0,0,0,0,0,0,0]};
+  const thisWk=wk.hrs.reduce((a,b)=>a+b,0);
+  const allHrs=Object.values(S.wkd).reduce((s,w)=>s+(w.hrs||[]).reduce((a,b)=>a+b,0),0);
+  const wActive=Object.values(S.wkd).filter(w=>(w.hrs||[]).reduce((a,b)=>a+b,0)>0).length;
+  const pct=plan.hrs>0?Math.min(100,Math.round(thisWk/plan.hrs*100)):0;
+
+  const wkStart=new Date(START.getTime()+(Math.max(1,week)-1)*7*24*60*60*1000);
+  const todayStr=new Date().toDateString();
+  const dayGrid='<div class="day-list">'+DAYS.map((d,i)=>{
+    const h=wk.hrs[i]||0;
+    const dt=new Date(wkStart.getTime()+i*24*60*60*1000);
+    const isToday=week>0&&dt.toDateString()===todayStr;
+    return '<div class="day-row"'+(isToday?' style="border-color:'+plan.color+'66;background:'+plan.color+'0a"':'')+'>'
+      +'<div><div class="day-nm2" style="color:'+(isToday?plan.color:(h>0?'var(--tx)':'var(--mt)'))+'">'+d+(isToday?' \u00b7 today':'')+'</div>'
+      +'<div class="day-dt">'+(week>0?dt.toLocaleDateString('en-GB',{day:'numeric',month:'short'}):'')+'</div></div>'
+      +'<div class="day-ctrl">'
+      +'<button class="stepbtn" onclick="addDayHrs('+i+',-0.5)">\u2212</button>'
+      +'<div class="day-val" style="color:'+(h>0?plan.color:'var(--mt)')+'">'+h+'h</div>'
+      +'<button class="stepbtn" style="color:'+plan.color+';border-color:'+plan.color+'55" onclick="addDayHrs('+i+',0.5)">+</button>'
+      +'</div></div>';
+  }).join('')+'</div>';
+
+  const tasks=plan.tasks.map((t,i)=>{
+    const key='tk-w'+week+'-t'+i, done=!!S.ck[key];
+    return '<div class="tck'+(done?' done':'')+'" data-toggle="'+key+'">'
+      +'<div class="tckbox"><div class="tckmark">&#10003;</div></div>'
+      +'<div class="tck-tx">'+esc(t)+'</div></div>';
+  }).join('');
+
+  const secBars=[
+    {label:'Books',   color:'#00C9A7',done:BOOKS.flatMap(b=>b.chapters.filter(c=>c.tier!=='skip')).filter(c=>S.ck[c.id]).length,   total:BOOKS.flatMap(b=>b.chapters.filter(c=>c.tier!=='skip')).length},
+    {label:'Certs',   color:'#F59E0B',done:CERTS.flatMap(c=>c.modules).filter(m=>S.ck[m.id]).length,total:CERTS.flatMap(c=>c.modules).length},
+    {label:'Projects',color:'#EC4899',done:PROJECTS.flatMap(p=>p.steps).filter(s=>S.ck[s.id]).length,total:PROJECTS.flatMap(p=>p.steps).length},
+    {label:'Setup',   color:'#3B82F6',done:SETUP.flatMap(s=>s.steps).filter(s=>S.ck[s.id]).length,total:SETUP.flatMap(s=>s.steps).length},
+    {label:'Launch',  color:'#8B5CF6',done:LAUNCH.flatMap(l=>l.steps).filter(s=>S.ck[s.id]).length,total:LAUNCH.flatMap(l=>l.steps).length},
+  ].map(s=>{
+    const p=s.total?Math.round(s.done/s.total*100):0;
+    return '<div style="display:grid;grid-template-columns:50px 1fr 36px;gap:7px;align-items:center;margin-bottom:7px">'
+      +'<div style="font-size:9px;color:'+s.color+';font-family:monospace">'+s.label+'</div>'
+      +barH(p,s.color,4)
+      +'<div style="font-size:8px;color:var(--mt);text-align:right;font-family:monospace">'+s.done+'/'+s.total+'</div></div>';
+  }).join('');
+
+  return '<div class="wk-head">'
+    +'<div class="wk-row"><div>'
+    +'<div class="wk-ey" style="color:'+plan.color+'">'+(week<=0?'PRE-START':'WEEK '+week+' OF 65')+'</div>'
+    +'<div class="wk-focus" style="color:'+plan.color+'">'+esc(plan.focus)+'</div>'
+    +'<div class="wk-meta">'+(week<=0?'Starts 1 Jul 2026':getWeekDateRange(week))+' \xb7 '+esc(plan.phase)+'</div></div>'
+    +'<div><div class="wk-total" style="color:'+plan.color+'">'+thisWk+'h</div><div class="wk-tgt">of '+plan.hrs+'h target</div></div></div>'
+    +barH(pct,plan.color,5)
+    +'<div style="font-size:8px;color:var(--mt);margin-top:2px">'+pct+'% of weekly target</div></div>'
+    +'<div style="padding:8px 16px 0;border-bottom:1px solid var(--brd)"><div class="slabel" style="margin-top:0">Daily study log — week '+week+'</div></div>'
+    +dayGrid
+    +'<div style="padding:11px 16px;border-bottom:1px solid var(--brd)"><div class="slabel" style="margin-top:0">This week\'s focus tasks</div>'+tasks+'</div>'
+    +'<div class="stat-grid">'
+    +'<div class="stat-c"><div class="stat-l">TOTAL HOURS</div><div class="stat-v">'+allHrs+'h</div><div class="stat-s">'+(wActive>0?Math.round(allHrs/wActive*10)/10:0)+'h avg/wk</div></div>'
+    +'<div class="stat-c"><div class="stat-l">WEEKS ACTIVE</div><div class="stat-v">'+wActive+'</div><div class="stat-s">of '+week+' elapsed</div></div>'
+    +'<div class="stat-c"><div class="stat-l">START DATE</div><div class="stat-v" style="font-size:12px">1 Jul 2026</div><div class="stat-s">'+(week<=0?'Not started':'Week '+week)+'</div></div>'
+    +'</div>'
+    +'<div style="padding:11px 16px 80px"><div class="slabel" style="margin-top:0">Section progress</div>'+secBars+'</div>';
+}
+
+// ── GANTT VIEW ─────────────────────────────────────────────────────────────────
+function renderGantt(){
+  const LW=G_LW, CW=G_CW, totalW=LW+G_MONTHS.length*CW;
+  let out='<div class="g-wrap"><div class="g-inner" style="min-width:'+totalW+'px;padding:12px 0 0">';
+
+  // Year bands
+  out+='<div style="display:flex;margin-left:'+LW+'px;margin-bottom:2px">'
+    +'<div style="width:'+(6*CW)+'px;font-size:9px;font-family:monospace;color:var(--mt);border-left:.5px solid #2a2a3e;padding-left:4px">2026</div>'
+    +'<div style="width:'+(10*CW)+'px;font-size:9px;font-family:monospace;color:var(--mt);border-left:.5px solid #2a2a3e;padding-left:4px">2027</div>'
+    +'</div>';
+
+  // Month headers
+  out+='<div style="display:flex;margin-left:'+LW+'px;border-bottom:.5px solid #2a2a3e">';
+  G_MONTHS.forEach(m=>{ out+='<div class="g-mc" style="width:'+CW+'px">'+m+'</div>'; });
+  out+='</div>';
+
+  // Phases
+  G_ROWS.forEach(phase=>{
+    out+='<div style="border-bottom:.5px solid #1a1a2e;padding-bottom:5px">'
+      +'<div class="g-phase-hdr"><div style="width:'+(LW-8)+'px;flex-shrink:0">'
+      +'<div class="g-plbl" style="color:'+phase.color+'">'+esc(phase.section)+'</div></div>'
+      +'<div style="flex:1;height:.5px;background:linear-gradient(90deg,'+phase.color+'55,transparent)"></div></div>';
+
+    phase.tracks.forEach(t=>{
+      const bw=Math.max(t.dur*CW-3,8), isP=t.type==='project';
+      out+='<div class="g-track"><div class="g-tlbl" style="width:'+LW+'px;flex-shrink:0">'
+        +'<div class="g-tname">'+esc(t.name)+'</div>'
+        +'<div class="g-tdate">'+esc(t.dates)+'</div></div>'
+        +'<div class="g-barea" style="flex:1;position:relative;height:27px">'
+        +'<div class="g-bar" style="left:'+Math.round(t.start*CW)+'px;width:'+bw+'px;height:'+(isP?17:14)+'px;'
+        +'background:'+(isP?'linear-gradient(90deg,'+phase.color+'2e,'+phase.color+'16)':phase.color+'16')+';'
+        +'border-color:'+phase.color+(isP?'aa':'55')+';'
+        +(isP?'box-shadow:0 0 6px '+phase.color+'22;':'')
+        +'">';
+      if(t.dur*CW>55) out+='<span style="font-size:8px;font-family:monospace;color:'+phase.color+';white-space:nowrap;font-weight:'+(isP?600:400)+'">'+(isP?esc(t.dates):(t.dur<1?Math.round(t.dur*4)+'wk':t.dur+'mo'))+'</span>';
+      out+='</div>';
+      if(t.exam) out+='<div class="g-exam" style="left:'+(Math.round((t.start+t.dur)*CW)+2)+'px;color:'+phase.color+';background:'+phase.color+'18;border-color:'+phase.color+'55">'+esc('\u2726 '+t.exam)+'</div>';
+      out+='</div></div>';
+    });
+    out+='</div>';
+  });
+
+  // Milestones
+  out+='<div style="margin-left:'+LW+'px;margin-top:12px;position:relative;height:64px">';
+  G_MILESTONES.forEach(ms=>{
+    out+='<div class="g-ms" style="left:'+(ms.month*CW)+'px;top:'+(ms.top||0)+'px">'
+      +'<div class="g-ms-dot" style="background:'+ms.color+';border-color:'+ms.bc+';box-shadow:0 0 5px '+ms.color+'55"></div>'
+      +'<div style="width:1px;height:10px;background:'+ms.color+';opacity:.4"></div>'
+      +'<div class="g-ms-lbl" style="color:'+ms.color+'">'+esc(ms.label)+'</div>'
+      +'<div style="font-size:7px;font-family:monospace;color:var(--mt);text-align:center">'+esc(ms.date)+'</div></div>';
+  });
+  out+='</div>';
+
+  // Legend
+  out+='<div style="display:flex;flex-wrap:wrap;gap:5px 14px;margin:10px 8px 0;padding-top:9px;border-top:.5px solid #181828">';
+  G_ROWS.forEach(p=>{ out+='<div style="display:flex;align-items:center;gap:5px;font-size:9px;color:#888898"><div style="width:13px;height:5px;border-radius:2px;background:'+p.color+'"></div>'+esc(p.section)+'</div>'; });
+  out+='<span style="font-size:8px;color:#444460;margin-left:4px">\u2726 = exam date \xb7 dashed = optional</span></div>';
+
+  // Project cards
+  const projs=[
+    {n:'P1 \xb7 Retail Sales Dashboard',     d:'Nov \u2013 Dec 2026',       h:'20\u201325 hrs',c:'#a78bfa'},
+    {n:'P2 \xb7 Data Quality Audit',          d:'Dec 2026 \u2013 Jan 2027',  h:'15\u201320 hrs',c:'#a78bfa'},
+    {n:'P3 \xb7 Automated ETL Pipeline',      d:'Jan \u2013 Mar 2027',       h:'25\u201330 hrs',c:'#a78bfa'},
+    {n:'P4 \xb7 Customer Segmentation (RFM)', d:'Feb \u2013 Mar 2027',       h:'20\u201325 hrs',c:'#a78bfa'},
+    {n:'P5 \xb7 Real Client Engagement',      d:'Mar \u2013 Apr 2027',       h:'30\u201340 hrs',c:'#10B981'},
+  ];
+  out+='<div style="margin:12px 8px 0">'
+    +'<div class="slabel" style="margin-top:0">Portfolio projects \u2014 dates at a glance</div>';
+  projs.forEach((p,i)=>{
+    out+='<div style="display:grid;grid-template-columns:22px 1fr 118px 58px;gap:7px;align-items:center;padding:8px 10px;background:#0d0d1a;border:1px solid '+p.c+'33;border-radius:7px;margin-bottom:4px">'
+      +'<div style="font-family:monospace;font-size:11px;font-weight:700;color:'+p.c+'">P'+(i+1)+'</div>'
+      +'<div style="font-size:11px;color:#d0ccc4">'+p.n+'</div>'
+      +'<div style="font-size:10px;font-family:monospace;color:'+p.c+'">'+p.d+'</div>'
+      +'<div style="font-size:9px;font-family:monospace;color:#555570;text-align:right">'+p.h+'</div>'
+      +'</div>';
+  });
+  out+='</div></div></div>';
+  return out;
+}
+
+// ── MOMENTUM VIEW ──────────────────────────────────────────────────────────────
+function renderMomentum(){
+  const moLabels=['Stay Motivated','Rewards','Rates & Income'];
+  const nav='<div class="subtabs">'+moLabels.map((l,i)=>
+    '<button class="stab'+(S.moTab===i?' on':'')+'" style="'+(S.moTab===i?'border-bottom-color:#F59E0B;color:#F59E0B':'')+'" onclick="setMoTab('+i+')">'+esc(l)+'</button>'
+  ).join('')+'</div>';
+
+  let body='';
+
+  if(S.moTab===0){
+    body='<div style="font-size:11px;color:var(--mt);line-height:1.7;margin-bottom:12px;padding:10px 12px;background:#091410;border:1px solid #1a3a22;border-radius:7px"><strong style="color:#10B981">15 months is a long time.</strong> Motivation will peak and crash multiple times. These strategies are based on what actually works.</div>';
+    body+=MOTIVATION.map(m=>{
+      const open=S.openMotiv===m.id;
+      return '<div class="mo-card'+(open?' open':'')+'" data-motiv="'+m.id+'">'
+        +'<div class="mo-hdr"><div class="mo-icon">'+m.icon+'</div><div style="flex:1">'
+        +'<div class="mo-ph" style="color:'+m.color+'">'+esc(m.phase.toUpperCase())+'</div>'
+        +'<div class="mo-title">'+esc(m.title)+'</div>'
+        +'</div><div class="mo-arr">&#8250;</div></div>'
+        +(open?'<div class="mo-body"><div class="mo-txt">'+esc(m.body)+'</div>'
+          +'<div class="mo-act" style="background:'+m.color+'12;border:1px solid '+m.color+'2e"><strong style="color:'+m.color+'">Action: </strong><span style="color:var(--mt)">'+esc(m.action)+'</span></div></div>':'')
+        +'</div>';
+    }).join('');
+  }
+
+  else if(S.moTab===1){
+    const claimedCnt=REWARDS.filter(r=>S.ck['rw-'+r.id]).length;
+    body='<div style="margin-bottom:11px;padding:10px 12px;background:var(--surf);border:1px solid var(--brd);border-radius:7px;font-size:10px;color:var(--mt);line-height:1.65">'
+      +'<strong style="color:#F59E0B">Rewards are not optional.</strong> They close the loop between effort and recognition. Only claim what you have actually achieved.'
+      +'<div style="margin-top:4px;font-family:monospace;font-size:9px;color:#F59E0B">'+claimedCnt+' / '+REWARDS.length+' claimed</div></div>';
+    const TC={Week:'#00C9A7',Phase:'#3B82F6',Cert:'#F59E0B',Portfolio:'#EC4899',Launch:'#8B5CF6',Revenue:'#F97316'};
+    const tiers=[...new Set(REWARDS.map(r=>r.tier))];
+    body+=tiers.map(tier=>{
+      const tc=TC[tier]||'#F59E0B';
+      const rows=REWARDS.filter(r=>r.tier===tier).map(r=>{
+        const key='rw-'+r.id, claimed=!!S.ck[key];
+        return '<div class="rw-card'+(claimed?' claimed':'')+'" data-toggle="'+key+'">'
+          +'<div class="rw-icon">'+r.icon+'</div>'
+          +'<div style="flex:1"><div class="rw-title">'+esc(r.title)+'</div>'
+          +'<div class="rw-when">'+esc(r.when)+'</div>'
+          +'<div class="rw-desc">'+esc(r.reward)+'</div>'
+          +(claimed?'<div style="font-size:8px;letter-spacing:.1em;color:'+tc+';margin-top:4px">&#10003; CLAIMED</div>':'')
+          +'</div><div class="rw-val">'+esc(r.value)+'</div></div>';
+      }).join('');
+      return '<div style="margin-bottom:16px"><div style="font-size:8px;letter-spacing:.2em;color:'+tc+';text-transform:uppercase;padding-left:7px;border-left:3px solid '+tc+';margin-bottom:7px">'+tier+' rewards</div>'+rows+'</div>';
+    }).join('');
+  }
+
+  else {
+    body+='<div class="slabel" style="margin-top:0">Realistic income timeline</div>';
+    body+=RATES.reality.map(r=>
+      '<div class="income-row"><div style="font-size:9px;font-family:monospace;color:var(--mt)">'+esc(r.month)+'</div>'
+      +'<div style="font-size:12px;font-weight:700;font-family:monospace;color:'+(r.hi?'#00C9A7':'#F59E0B')+'">'+esc(r.income)+'</div>'
+      +'<div style="font-size:10px;color:var(--mt);line-height:1.4">'+esc(r.note)+'</div></div>'
+    ).join('');
+    body+='<div class="slabel">Hourly rate progression</div>';
+    body+=RATES.stages.map((s,i)=>
+      '<div class="rate-bar-row"><div style="display:flex;justify-content:space-between;margin-bottom:3px">'
+      +'<div style="font-size:10px;color:var(--tx)">'+esc(s.label)+'</div>'
+      +'<div style="font-family:monospace;font-size:12px;font-weight:700;color:#00C9A7">'+esc(s.rate)+'</div></div>'
+      +'<div style="height:5px;background:#1a1a2e;border-radius:5px;overflow:hidden;margin-bottom:2px"><div style="height:100%;width:'+((i+1)*20)+'%;background:linear-gradient(90deg,#00C9A7,#3B82F6)"></div></div>'
+      +'<div style="display:flex;justify-content:space-between"><div style="font-size:9px;color:var(--mt)">'+esc(s.note)+'</div>'
+      +'<div style="font-family:monospace;font-size:9px;color:#3B82F6;margin-left:8px;flex-shrink:0">'+esc(s.monthly)+'/mo</div></div></div>'
+    ).join('');
+    body+='<div class="slabel">Retainer income model</div>'
+      +'<div style="font-size:10px;color:var(--mt);margin-bottom:8px;line-height:1.6">Two retainer clients at \u20ac1,500/mo gives you a \u20ac3,000/mo floor before any new project work.</div>';
+    body+=RATES.retainerMath.map(r=>
+      '<div class="ret-row"><div style="font-size:10px;color:var(--tx)">'+esc(r.label)+'</div>'
+      +'<div style="font-family:monospace;font-size:10px;color:var(--mt)">'+esc(r.passive)+'</div>'
+      +'<div style="font-family:monospace;font-size:10px;color:var(--mt)">+'+esc(r.project)+'</div>'
+      +'<div style="font-family:monospace;font-size:12px;font-weight:700;color:#00C9A7">'+esc(r.total)+'</div></div>'
+    ).join('');
+    body+='<div class="slabel">Tax note (France + US)</div>'
+      +'<div class="tax-box"><div style="font-size:8px;letter-spacing:.15em;color:#e2693a;margin-bottom:5px">&#9888; IMPORTANT</div>'+esc(RATES.taxNote)+'</div>';
+  }
+
+  return nav+'<div style="padding:10px 16px 80px">'+body+'</div>';
+}
+
+// ── NAV + RENDER ──────────────────────────────────────────────────────────────
+const NAV=[
+  {id:'gantt',    icon:'\uD83D\uDDD3',  label:'Timeline', color:'#a78bfa'},
+  {id:'setup',    icon:'\uD83D\uDEE0',  label:'Setup',    color:'#3B82F6'},
+  {id:'books',    icon:'\uD83D\uDCDA', label:'Books',    color:'#00C9A7'},
+  {id:'certs',    icon:'\uD83C\uDFC5', label:'Certs',    color:'#F59E0B'},
+  {id:'projects', icon:'\uD83D\uDDC2',  label:'Projects', color:'#EC4899'},
+  {id:'launch',   icon:'\uD83D\uDE80', label:'Launch',   color:'#8B5CF6'},
+  {id:'tracker',  icon:'\uD83D\uDCCA', label:'Tracker',  color:'#10B981'},
+  {id:'momentum', icon:'\uD83D\uDD25', label:'Momentum', color:'#F59E0B'},
+];
+
+function render(){
+  const pct=totalPct();
+  document.getElementById('hdr-pct').textContent=pct+'%';
+  document.getElementById('hdr-pct').style.color=pct===100?'#00C9A7':'#f0ece4';
+  document.getElementById('hdr-bar').style.width=pct+'%';
+  document.getElementById('hdr-sub').textContent=
+    S.nav==='tracker'?'Week '+Math.max(0,getWeekNum())+' \xb7 '+getWeekPlan(getWeekNum()).focus:'Progress saves automatically';
+
+  const views={gantt:renderGantt,setup:renderSetup,books:renderBooks,certs:renderCerts,
+               projects:renderProjects,launch:renderLaunch,tracker:renderTracker,momentum:renderMomentum};
+  document.getElementById('content').innerHTML=(views[S.nav]||renderGantt)();
+  document.getElementById('nav').innerHTML=NAV.map(n=>{
+    const on=n.id===S.nav;
+    return '<button class="nb'+(on?' on':'')+'" style="color:'+(on?n.color:'var(--mt)')+';border-top-color:'+(on?n.color:'transparent')+'" onclick="setNav_'+n.id+'()">'
+      +'<div class="nb-icon">'+n.icon+'</div>'+n.label+'</button>';
+  }).join('');
+}
+
+// Individual nav setters — no string args, avoids all quoting issues
+function setNav_gantt(){S.nav='gantt';render();}
+function setNav_setup(){S.nav='setup';render();}
+function setNav_books(){S.nav='books';render();}
+function setNav_certs(){S.nav='certs';render();}
+function setNav_projects(){S.nav='projects';render();}
+function setNav_launch(){S.nav='launch';render();}
+function setNav_tracker(){S.nav='tracker';render();}
+function setNav_momentum(){S.nav='momentum';render();}
+
+function setBookTab(i){S.bookTab=i;render();}
+function setBookView(i){S.bookView=i;render();}
+function setCertTab(i){S.certTab=i;render();}
+function setProjTab(i){S.projTab=i;render();}
+function setSetupTab(i){S.setupTab=i;render();}
+function setLaunchTab(i){S.launchTab=i;render();}
+function setMoTab(i){S.moTab=i;render();}
+
+// Event delegation: checkboxes + motivation accordion
+document.getElementById('content').addEventListener('click',function(e){
+  const t=e.target.closest('[data-toggle]');
+  if(t){toggle(t.dataset.toggle);return;}
+  const m=e.target.closest('[data-motiv]');
+  if(m){S.openMotiv=S.openMotiv===m.dataset.motiv?null:m.dataset.motiv;render();}
+});
+
+render();
+
+</script>
+</body>
+</html>
